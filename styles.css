@@ -110,7 +110,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .hero::before {
   content: ""; position: absolute; inset: 0;
-  background: radial-gradient(70% 90% at 20% 30%, rgba(44,105,238,.55), transparent 70%);
+  background: radial-gradient(192.92% 90.26% at 89.63% 69.44%, #adbbff 0%, #2c69ee 100%);
 }
 .hero__lines { position: absolute; right: 2%; top: 0; width: min(520px, 36vw); z-index: 1; }
 .hero__whale {
