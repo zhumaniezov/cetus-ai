@@ -9,10 +9,10 @@
    через Telegram / WhatsApp / почту.
    ========================================================= */
 const CONFIG = {
-  telegram: "your_telegram",          // без @
-  whatsapp: "998000000000",           // только цифры
-  phone: "+998 00 000-00-00",
-  email: "hello@example.uz",
+  telegram: "zhumaniezov",            // без @
+  whatsapp: "",                       // только цифры; пусто = кнопка WhatsApp скрыта
+  phone: "+998 90 826-33-96",
+  email: "",                          // пусто = почта скрыта
   city: "Ташкент, Узбекистан",
   FORM_ENDPOINT: ""
 };
@@ -51,11 +51,11 @@ onScroll();
 const tel = CONFIG.phone.replace(/[^\d+]/g, "");
 $("#contactList").innerHTML = `
   <li><a href="https://t.me/${CONFIG.telegram}" target="_blank" rel="noopener"><i>✈</i><div><small>Telegram</small>@${CONFIG.telegram}</div></a></li>
-  <li><a href="tel:${tel}"><i>☎</i><div><small>Телефон</small>${CONFIG.phone}</div></a></li>
-  <li><a href="mailto:${CONFIG.email}"><i>@</i><div><small>Почта</small>${CONFIG.email}</div></a></li>
+  <li><a href="tel:${tel}"><i>☎</i><div><small>Телефон / Telegram</small>${CONFIG.phone}</div></a></li>
+  ${CONFIG.email ? `<li><a href="mailto:${CONFIG.email}"><i>@</i><div><small>Почта</small>${CONFIG.email}</div></a></li>` : ""}
   <li><span><i>⌖</i><div><small>Офис</small>${CONFIG.city}</div></span></li>`;
 $("#footerContacts").innerHTML = `
-  <a href="mailto:${CONFIG.email}">${CONFIG.email}</a>
+  ${CONFIG.email ? `<a href="mailto:${CONFIG.email}">${CONFIG.email}</a>` : ""}
   <a href="tel:${tel}">${CONFIG.phone}</a>
   <a href="https://t.me/${CONFIG.telegram}" target="_blank" rel="noopener">Telegram: @${CONFIG.telegram}</a>`;
 
@@ -349,13 +349,13 @@ function showModal(sent, text) {
   $("#modalTitle").textContent = sent ? "Заявка отправлена" : "Заявка готова";
   $("#modalText").textContent = sent
     ? "Спасибо! Мы свяжемся с вами в течение рабочего дня."
-    : "Текст заявки скопирован. Отправьте его удобным способом:";
+    : "Текст заявки скопирован. Отправьте его нам в Telegram:";
   $("#modalPre").textContent = text;
   const enc = encodeURIComponent(text);
   $("#modalActions").innerHTML = sent ? `<button class="btn btn--navy" data-close>Закрыть</button>` : `
     <a class="btn btn--navy" href="https://t.me/${CONFIG.telegram}" target="_blank" rel="noopener">Telegram</a>
-    <a class="btn btn--outline" href="https://wa.me/${CONFIG.whatsapp}?text=${enc}" target="_blank" rel="noopener">WhatsApp</a>
-    <a class="btn btn--outline" href="mailto:${CONFIG.email}?subject=${encodeURIComponent("Заявка: локальный ИИ")}&body=${enc}">Почта</a>
+    ${CONFIG.whatsapp ? `<a class="btn btn--outline" href="https://wa.me/${CONFIG.whatsapp}?text=${enc}" target="_blank" rel="noopener">WhatsApp</a>` : ""}
+    ${CONFIG.email ? `<a class="btn btn--outline" href="mailto:${CONFIG.email}?subject=${encodeURIComponent("Заявка: локальный ИИ")}&body=${enc}">Почта</a>` : ""}
     <button class="btn btn--outline" id="copyBtn">Скопировать</button>`;
   if (!sent) {
     copy(text);
