@@ -1,0 +1,4 @@
+# local tooling
+.claude/
+# internal business documents (not for the public site)
+internal/

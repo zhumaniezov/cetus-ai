@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sirdosh AI — локальный ИИ для компаний в Узбекистане</title>
+  <meta name="description" content="Внедрение собственного (локального) ИИ в компании: аудит, подбор серверов и GPU, развёртывание open-source LLM, база знаний, дообучение, интеграции с 1С и Bitrix24, поддержка. Ташкент, Узбекистан." />
+  <meta property="og:title" content="Sirdosh AI — ваш ИИ, ваши данные, ваш сервер" />
+  <meta property="og:description" content="Локальные LLM под ключ для бизнеса в Узбекистане: от аудита и железа до обучения модели на ваших документах." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#142D99" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="#top" class="logo" aria-label="Sirdosh AI">
+      <svg class="logo__icon" viewBox="0 0 40 28" aria-hidden="true"><use href="#i-whale"/></svg>
+      <span>SirdoshAI</span>
+    </a>
+    <nav class="nav" id="navLinks">
+      <a href="#services">Услуги <i class="chev"></i></a>
+      <a href="#process">Этапы</a>
+      <a href="#pricing">Тарифы</a>
+      <a href="#calc">Калькулятор</a>
+      <a href="#stack">Модели и железо</a>
+      <a href="#materials">Материалы</a>
+      <span class="nav__sep" aria-hidden="true"></span>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header__right">
+      <a href="#contact" class="btn btn--navy btn--xs">Обсудить проект</a>
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <svg class="hero__lines" viewBox="0 0 520 300" aria-hidden="true">
+    <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M150 -10 V120 C150 140 160 150 175 162 L240 214 C255 226 262 236 262 256 V320" stroke-opacity=".28" stroke-width="10"/>
+      <path d="M210 -10 V60" stroke-opacity=".5" stroke-width="10"/>
+      <path d="M268 -10 V150" stroke-opacity=".85" stroke-width="10"/>
+      <path d="M470 -10 V170 C470 190 462 200 448 214 L420 240" stroke-opacity=".3" stroke-width="10"/>
+    </g>
+  </svg>
+  <img class="hero__whale" src="assets/whale-hero.webp" alt="" width="1532" height="1018" fetchpriority="high" />
+
+  <div class="hero__grid">
+    <h1 class="hero__title">Собственный ИИ<br/>для вашей компании.<br/>Данные остаются у вас</h1>
+
+    <div class="hero__cards">
+      <a class="hcard hcard--white" href="#stack">
+        <p class="hcard__title">DeepSeek V4 Flash, Gemma 4, gpt-oss: запускаем современные open-weight модели на вашем сервере, без передачи данных в облако</p>
+        <span class="arrow arrow--navy" aria-hidden="true"></span>
+      </a>
+      <a class="hcard hcard--navy" href="#pricing">
+        <span class="tag tag--white">Пилот</span>
+        <p class="hcard__title">Корпоративный ИИ-ассистент за 6–10 недель</p>
+        <p class="hcard__sub">Чат и база знаний по документам для одного отдела на вашем железе</p>
+        <span class="arrow arrow--white" aria-hidden="true"></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT + STATS ============ -->
+<section class="section" id="about">
+  <div class="wrap split">
+    <div class="split__text">
+      <h2 class="h2">Полный цикл внедрения локального ИИ</h2>
+      <p class="text">Sirdosh AI проектирует и внедряет корпоративные языковые модели на оборудовании заказчика: оцениваем бизнес и процессы, подбираем серверы и GPU, разворачиваем модель, подключаем документы и системы компании, обучаем сотрудников и сопровождаем систему.</p>
+      <a href="#services" class="btn btn--navy btn--arrow">Об услугах <span class="arrow arrow--white"></span></a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>0 байт</b><span>данных уходит во внешние облака: всё работает в контуре компании</span></div>
+      <div class="stat"><b>6–10 нед</b><span>до работающего пилота на одном отделе</span></div>
+      <div class="stat"><b>UZ·RU·EN</b><span>ассистент отвечает на узбекском, русском и английском</span></div>
+      <div class="stat"><b>8</b><span>направлений работ: от аудита до сопровождения</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MODELS WALL ============ -->
+<section class="section section--tight section--rounded-bottom">
+  <div class="wrap">
+    <h2 class="h2">Работаем с ведущими<br/>open-weight моделями</h2>
+  </div>
+  <div class="wall" aria-label="Модели">
+    <div class="wall__row">
+      <div class="wall__track">
+        <span class="wm wm--1">DeepSeek</span><span class="wm wm--2">Qwen</span><span class="wm wm--3">Kimi</span><span class="wm wm--4">GLM</span><span class="wm wm--5">gpt‑oss</span><span class="wm wm--6">Gemma</span><span class="wm wm--7">Llama</span>
+        <span class="wm wm--1">DeepSeek</span><span class="wm wm--2">Qwen</span><span class="wm wm--3">Kimi</span><span class="wm wm--4">GLM</span><span class="wm wm--5">gpt‑oss</span><span class="wm wm--6">Gemma</span><span class="wm wm--7">Llama</span>
+      </div>
+    </div>
+    <div class="wall__row wall__row--rev">
+      <div class="wall__track">
+        <span class="wm wm--3">Mistral</span><span class="wm wm--5">MiniMax</span><span class="wm wm--1">Nemotron</span><span class="wm wm--6">Phi</span><span class="wm wm--2">Granite</span><span class="wm wm--4">vLLM</span><span class="wm wm--7">Ollama</span>
+        <span class="wm wm--3">Mistral</span><span class="wm wm--5">MiniMax</span><span class="wm wm--1">Nemotron</span><span class="wm wm--6">Phi</span><span class="wm wm--2">Granite</span><span class="wm wm--4">vLLM</span><span class="wm wm--7">Ollama</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY (BENTO) ============ -->
+<section class="section section--blue" id="why">
+  <div class="wrap">
+    <h2 class="h2">Безопасный ИИ для работы<br/>с конфиденциальными данными</h2>
+    <div class="bento">
+      <article class="bento__main">
+        <h3 class="bento__title">Локальная LLM-платформа</h3>
+        <div class="bento__inner">
+          <div class="bento__stats">
+            <div><b>100%</b><span>запросов и документов обрабатываются на вашем сервере</span></div>
+            <div><b>без лимитов</b><span>на токены и число пользователей: нет оплаты за каждый запрос</span></div>
+          </div>
+          <img class="bento__whale" src="assets/whale-hero.webp" alt="" loading="lazy" />
+          <a href="#calc" class="playlink"><span class="play"></span>Рассчитать бюджет</a>
+        </div>
+      </article>
+      <article class="tile"><h3>Конфиденциальность</h3><p>договоры, финансы, клиентские данные и код не покидают периметр</p></article>
+      <article class="tile"><h3>Air‑gap</h3><p>возможна полная изоляция от интернета</p></article>
+      <article class="tile tile--sm"><h3>Регуляторика</h3><p>банковская тайна, локализация биометрии и данных абонентов</p></article>
+      <article class="tile tile--sm"><h3>Свои данные</h3><p>ответы по вашим регламентам и 1С, со ссылкой на источник</p></article>
+      <article class="tile tile--sm"><h3>Узбекский</h3><p>модели под UZ (латиница и кириллица), RU, EN</p></article>
+      <article class="tile tile--wide"><h3>Независимость</h3><p>от блокировок, санкций и изменения цен зарубежных облачных сервисов</p></article>
+      <a class="tile tile--navy" href="#pricing"><h3>Смотреть тарифы</h3><span class="arrow arrow--white"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES (ECOSYSTEM) ============ -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="h2">Услуги по внедрению<br/>локального ИИ</h2>
+      <a href="#pricing" class="btn btn--navy btn--arrow">Прайс-лист <span class="arrow arrow--white"></span></a>
+    </div>
+    <div class="eco">
+      <div class="eco__tabs" role="tablist" id="ecoTabs"></div>
+      <div class="eco__cards" id="ecoCards"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="h2">Внедрение занимает месяцы,<br/>поэтому идём этапами</h2>
+      <a href="#contact" class="btn btn--navy btn--arrow">Начать с аудита <span class="arrow arrow--white"></span></a>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <svg class="step__icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-search"/></svg>
+        <span class="step__time">2–4 недели</span>
+        <h3>Аудит и проектирование</h3>
+        <p>сотрудники, сценарии, ИБ, инфраструктура. Итог: ТЗ, архитектура, спецификация железа и бюджет</p>
+      </article>
+      <article class="step">
+        <svg class="step__icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-server"/></svg>
+        <span class="step__time">2–8 недель</span>
+        <h3>Инфраструктура</h3>
+        <p>закупка или аренда GPU-серверов, монтаж, ОС, драйверы, сеть, резервное копирование</p>
+      </article>
+      <article class="step">
+        <svg class="step__icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-chat"/></svg>
+        <span class="step__time">6–10 недель</span>
+        <h3>Пилот на отделе</h3>
+        <p>модель, чат и база знаний для 1–2 отделов, замеры качества ответов и экономии времени</p>
+      </article>
+      <article class="step">
+        <svg class="step__icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-code"/></svg>
+        <span class="step__time">2–6 месяцев</span>
+        <h3>Масштабирование</h3>
+        <p>все отделы и источники данных, 1С и CRM, дообучение модели, агенты и код-ассистент</p>
+      </article>
+      <article class="step">
+        <svg class="step__icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-pulse"/></svg>
+        <span class="step__time">постоянно</span>
+        <h3>Сопровождение</h3>
+        <p>обучение людей, обновление моделей, мониторинг качества, SLA</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA WITH 3D WHALE ============ -->
+<section class="cta-art">
+  <div class="wrap cta-art__inner">
+    <div>
+      <h2 class="h2">Поможем подобрать<br/>конфигурацию под ваш бизнес</h2>
+      <p class="text">Оставьте заявку: проведём бесплатную часовую консультацию и предварительно оценим сервер, модели и бюджет</p>
+      <a href="#contact" class="btn btn--navy">Получить консультацию</a>
+    </div>
+    <img class="cta-art__whale" src="assets/whale-hero.webp" alt="" loading="lazy" />
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="h2">Пакеты внедрения</h2>
+      <p class="text text--right">Цены ориентировочные, в USD, за услуги без стоимости оборудования. Точная смета после аудита. Оплата этапами: 30% / 40% / 30%</p>
+    </div>
+
+    <div class="plans">
+      <article class="plan">
+        <h3>Старт</h3>
+        <p class="plan__for">Пилот · до 50 сотрудников</p>
+        <div class="plan__price"><small>от</small>$9 500</div>
+        <span class="tag tag--blue">6–8 недель</span>
+        <ul class="plan__list">
+          <li>Экспресс-аудит и выбор сценариев</li>
+          <li>1 GPU-сервер (1–2 × 96 GB)</li>
+          <li>Модель класса Gemma 4 31B / gpt-oss-120b</li>
+          <li>Корпоративный чат и вход по логину</li>
+          <li>База знаний на 1 отдел (до 2 000 документов)</li>
+          <li>Обучение сотрудников: 1 группа</li>
+          <li>30 дней поддержки после запуска</li>
+        </ul>
+        <p class="plan__hw">Оборудование: ≈ $22–75 тыс. или аренда GPU в ЦОД Узбекистана</p>
+        <button class="btn btn--outline btn--block" data-plan="Старт">Выбрать «Старт»</button>
+      </article>
+
+      <article class="plan plan--grad">
+        <span class="plan__badge">Популярный</span>
+        <h3>Бизнес</h3>
+        <p class="plan__for">50–300 сотрудников</p>
+        <div class="plan__price"><small>от</small>$38 000</div>
+        <span class="tag tag--white">3–5 месяцев</span>
+        <ul class="plan__list">
+          <li>Полный AI-аудит и ТЗ</li>
+          <li>GPU-сервер 4–8 × RTX PRO 6000 или 4 × H200</li>
+          <li>2–3 модели под задачи (чат, код, эмбеддинги)</li>
+          <li>SSO / Active Directory, роли и права</li>
+          <li>База знаний на всю компанию</li>
+          <li>2 интеграции: 1С, Bitrix24 или amoCRM</li>
+          <li>Код-ассистент для разработчиков</li>
+          <li>Обучение: до 5 групп + «чемпионы ИИ»</li>
+          <li>3 месяца поддержки</li>
+        </ul>
+        <p class="plan__hw">Оборудование: ≈ $110–320 тыс.</p>
+        <button class="btn btn--white btn--block" data-plan="Бизнес">Выбрать «Бизнес»</button>
+      </article>
+
+      <article class="plan">
+        <h3>Enterprise</h3>
+        <p class="plan__for">300+ сотрудников · банки, телеком</p>
+        <div class="plan__price"><small>от</small>$120 000</div>
+        <span class="tag tag--blue">6–12+ месяцев</span>
+        <ul class="plan__list">
+          <li>Стратегия ИИ и дорожная карта на 1–2 года</li>
+          <li>HGX 8 × H200 / B200 и выше, отказоустойчивость</li>
+          <li>Флагманские модели: DeepSeek V4.1 Flash, GLM-5.3, Kimi</li>
+          <li>Дообучение на данных компании</li>
+          <li>AI-агенты под бизнес-процессы</li>
+          <li>Air-gap, аудит ИБ, журналирование</li>
+          <li>Передача знаний внутренней MLOps-команде</li>
+          <li>Выделенный менеджер, SLA 24/7</li>
+        </ul>
+        <p class="plan__hw">Оборудование: от $420 тыс. за узел</p>
+        <button class="btn btn--outline btn--block" data-plan="Enterprise">Выбрать «Enterprise»</button>
+      </article>
+    </div>
+
+    <h3 class="h3 mt">Сопровождение после запуска</h3>
+    <div class="support">
+      <div class="support__item"><b>Базовое</b><strong>$700 <small>/ мес</small></strong><span>мониторинг, обновления, реакция в течение 1 рабочего дня</span></div>
+      <div class="support__item"><b>Расширенное</b><strong>$2 500 <small>/ мес</small></strong><span>+ доработки до 20 ч/мес, новые источники в базе знаний, реакция 4 ч</span></div>
+      <div class="support__item support__item--navy"><b>Премиум</b><strong>от $7 000 <small>/ мес</small></strong><span>+ выделенный инженер, дообучение по графику, SLA 24/7</span></div>
+    </div>
+
+    <h3 class="h3 mt">Прайс-лист на отдельные услуги</h3>
+    <div class="table-wrap">
+      <table class="table">
+        <thead><tr><th>Услуга</th><th>Срок</th><th>Цена</th></tr></thead>
+        <tbody>
+          <tr><td>Консультация (онлайн или в офисе, Ташкент)</td><td>1 час</td><td>бесплатно</td></tr>
+          <tr><td>Экспресс-аудит: сценарии, оценка железа, бюджет (засчитывается в проект)</td><td>1–2 недели</td><td>$1 500</td></tr>
+          <tr><td>Полный AI-аудит, архитектура и ТЗ</td><td>2–4 недели</td><td>$3 000 – 6 000</td></tr>
+          <tr><td>Аудит для банков и госсектора (требования ЦБ и ИБ)</td><td>3–6 недель</td><td>$8 000 – 15 000</td></tr>
+          <tr><td>Сайзинг и спецификация GPU-серверов, сопровождение закупки</td><td>1–2 недели</td><td>$1 000 – 2 500</td></tr>
+          <tr><td>Развёртывание LLM, корпоративный чат и API</td><td>2–4 недели</td><td>от $5 000</td></tr>
+          <tr><td>Вход через Active Directory / SSO, роли и права</td><td>1 неделя</td><td>от $1 500</td></tr>
+          <tr><td>База знаний (RAG): пилот, один отдел</td><td>3–6 недель</td><td>от $6 000</td></tr>
+          <tr><td>База знаний (RAG): рабочая система на всю компанию</td><td>2–4 месяца</td><td>$15 000 – 40 000</td></tr>
+          <tr><td>Дополнительный источник: Confluence, SharePoint, почта, диск</td><td>1–2 недели</td><td>от $1 500</td></tr>
+          <tr><td>Дообучение эмбеддера для поиска (узбекский / русский)</td><td>2–4 недели</td><td>от $5 000</td></tr>
+          <tr><td>Дообучение LLM (LoRA) под терминологию, после RAG</td><td>4–8 недель</td><td>от $12 000</td></tr>
+          <tr><td>Локальный код-ассистент для разработчиков (IDE)</td><td>2–3 недели</td><td>от $4 000</td></tr>
+          <tr><td>Интеграция с 1С</td><td>3–6 недель</td><td>от $5 000</td></tr>
+          <tr><td>Интеграция с Bitrix24, amoCRM, Telegram</td><td>1–3 недели</td><td>от $2 500 / шт.</td></tr>
+          <tr><td>AI-агент под бизнес-процесс</td><td>4–8 недель</td><td>от $7 000</td></tr>
+          <tr><td>Тренинг для сотрудников (группа до 15 человек)</td><td>1 день</td><td>$800</td></tr>
+          <tr><td>Час специалиста: middle / senior / архитектор</td><td>—</td><td>$40 / $60 / $90</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Цены без НДС. Оборудование, доставка и таможенное оформление оплачиваются отдельно, по счетам поставщиков. Поставка GPU-серверов занимает 4–12 недель, для части моделей NVIDIA нужна экспортная лицензия США.</p>
+  </div>
+</section>
+
+<!-- ============ CALCULATOR ============ -->
+<section class="section section--blue section--rounded" id="calc">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="h2">Рассчитайте внедрение</h2>
+      <p class="text text--right">Ориентировочная оценка за минуту. Точная смета после аудита</p>
+    </div>
+
+    <div class="calc">
+      <form class="calc__form" id="calcForm" onsubmit="return false">
+        <div class="field">
+          <label for="employees">Сотрудников, которые будут пользоваться ИИ: <output id="employeesOut">120</output></label>
+          <input type="range" id="employees" min="0" max="1000" step="1" value="437" />
+          <div class="range-marks"><span style="left:0%">10</span><span style="left:28.2%">50</span><span style="left:59.6%">300</span><span style="left:80.7%">1 000</span><span style="left:100%">3 000</span></div>
+        </div>
+
+        <fieldset class="field">
+          <legend>Что нужно</legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="uc" value="chat" checked disabled /><span>Корпоративный чат</span></label>
+            <label class="chip"><input type="checkbox" name="uc" value="rag" checked /><span>База знаний по документам</span></label>
+            <label class="chip"><input type="checkbox" name="uc" value="code" /><span>Код-ассистент</span></label>
+            <label class="chip"><input type="checkbox" name="uc" value="agents" /><span>AI-агенты</span></label>
+            <label class="chip"><input type="checkbox" name="uc" value="finetune" /><span>Дообучение модели</span></label>
+            <label class="chip"><input type="checkbox" name="uc" value="uzbek" /><span>Упор на узбекский</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field field--row">
+          <div>
+            <label for="integrations">Интеграций (1С, CRM, боты): <output id="integrationsOut">1</output></label>
+            <input type="range" id="integrations" min="0" max="8" step="1" value="1" />
+          </div>
+          <div>
+            <label for="security">Безопасность</label>
+            <select id="security">
+              <option value="std">Стандарт (внутренняя сеть)</option>
+              <option value="high">Повышенная (аудит ИБ, журналы)</option>
+              <option value="airgap">Air-gap (без интернета)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="label">Оборудование</span>
+          <div class="segmented" role="radiogroup">
+            <label><input type="radio" name="hw" value="buy" checked /><span>Покупка</span></label>
+            <label><input type="radio" name="hw" value="rent" /><span>Аренда в ЦОД</span></label>
+            <label><input type="radio" name="hw" value="own" /><span>Уже есть</span></label>
+          </div>
+        </div>
+      </form>
+
+      <aside class="calc__result" aria-live="polite">
+        <span class="calc__label">Рекомендуемый пакет</span>
+        <b class="calc__tier" id="rTier">Бизнес</b>
+        <dl class="calc__list">
+          <div><dt>Конфигурация</dt><dd id="rHw">—</dd></div>
+          <div><dt>Модели</dt><dd id="rModels">—</dd></div>
+          <div><dt>Срок внедрения</dt><dd id="rTime">—</dd></div>
+        </dl>
+        <div class="calc__money">
+          <div><span>Услуги внедрения</span><b id="rServices">—</b></div>
+          <div><span id="rHwLabel">Оборудование</span><b id="rHwCost">—</b></div>
+          <div><span>Сопровождение</span><b id="rSupport">—</b></div>
+        </div>
+        <p class="calc__cloud" id="rCloud"></p>
+        <button class="btn btn--white btn--block btn--arrow" id="calcToForm">Отправить расчёт <span class="arrow arrow--navy"></span></button>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SCENARIO (CASE-STYLE) ============ -->
+<section class="section" id="scenario">
+  <div class="wrap">
+    <h2 class="h2">Типовой сценарий внедрения</h2>
+    <div class="cases-tabs" id="caseTabs">
+      <button class="is-active" data-case="0">Банк</button>
+      <button data-case="1">Производство</button>
+      <button data-case="2">IT-компания</button>
+    </div>
+    <div class="case" id="caseBox"></div>
+    <p class="note">Иллюстрация: типовые параметры проекта для сегмента, не данные конкретного клиента.</p>
+  </div>
+</section>
+
+<!-- ============ STACK ============ -->
+<section class="section section--blue" id="stack">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="h2">Модели и оборудование</h2>
+      <a href="#materials" class="btn btn--navy btn--arrow">Полный справочник <span class="arrow arrow--white"></span></a>
+    </div>
+    <p class="text lead-gap">Подбираем модель под задачу и бюджет, а не наоборот. Используем только open-weight модели, которые можно легально запускать у себя. Данные на декабрь 2026; финальный выбор делаем на аудите после тестов на ваших вопросах.</p>
+
+    <div class="table-wrap table-wrap--white">
+      <table class="table table--models">
+        <thead><tr><th>Модель</th><th>Параметры</th><th>Для чего</th><th>Минимальное железо</th><th>Лицензия</th></tr></thead>
+        <tbody>
+          <tr><td><b>gpt-oss-20b</b>, <b>Gemma 4</b> (E4B–12B)</td><td>4–21B</td><td>Лёгкий ассистент, черновики, классификация</td><td>1 GPU 16–32 GB</td><td>Apache 2.0</td></tr>
+          <tr><td><b>Gemma 4 31B</b>, <b>Qwen3.8-27B</b></td><td>27–31B (dense)</td><td>Универсальные: чат, документы, код. Gemma заметно лучше на узбекском</td><td>1 × RTX 5090 (4-bit) или 1 × RTX PRO 6000</td><td>Apache 2.0</td></tr>
+          <tr><td><b>gpt-oss-120b</b></td><td>117B (MoE, 5.1B акт.)</td><td>Рассуждения, аналитика, агенты</td><td>1 GPU 80–96 GB</td><td>Apache 2.0</td></tr>
+          <tr><td><b>DeepSeek V4 Flash</b></td><td>284B (MoE, 13B акт.)</td><td>Флагманское качество, один из лучших на узбекском</td><td>8 × RTX PRO 6000 или 4–8 × H200</td><td>MIT</td></tr>
+          <tr><td><b>GLM-5.3-Flash</b></td><td>320B (MoE, 18B акт.)</td><td>Код и агентные задачи</td><td>8 × RTX PRO 6000 или 4 × H200</td><td>MIT</td></tr>
+          <tr><td><b>DeepSeek V4.1 Flash</b></td><td>552B (MoE, 8–16B акт.)</td><td>Лучший open-weight результат на узбекском (UzLiB)</td><td>8 × H200 или 4 × B200</td><td>MIT</td></tr>
+          <tr><td><b>Kimi K2.5</b>, <b>GLM-5.2</b></td><td>744B–1T (MoE, 32–40B акт.)</td><td>Топовый код и агенты для крупных компаний</td><td>8 × H200 / B200</td><td>Модиф. MIT / MIT</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="hw">
+      <article class="hw__card">
+        <span class="tag tag--blue">S</span>
+        <h3>Рабочий сервер</h3>
+        <p class="hw__spec">1–2 × RTX PRO 6000 (96 GB) · 256–512 GB RAM · NVMe</p>
+        <p class="hw__users">20–50 пользователей</p>
+        <b class="hw__price">≈ $22–75 тыс.</b>
+      </article>
+      <article class="hw__card hw__card--grad">
+        <span class="tag tag--white">M</span>
+        <h3>Корпоративный сервер</h3>
+        <p class="hw__spec">4–8 × RTX PRO 6000 (384–768 GB) или 4 × H200</p>
+        <p class="hw__users">100–300 пользователей</p>
+        <b class="hw__price">≈ $110–320 тыс.</b>
+      </article>
+      <article class="hw__card">
+        <span class="tag tag--blue">L</span>
+        <h3>GPU-кластер</h3>
+        <p class="hw__spec">HGX 8 × H200 / B200, масштабирование узлами</p>
+        <p class="hw__users">1 000–3 000+ пользователей</p>
+        <b class="hw__price">≈ $420–600 тыс. за узел</b>
+      </article>
+    </div>
+    <p class="note">Цены на GPU в 2026 году выросли и сильно колеблются (RTX PRO 6000 ≈ $8,6–16 тыс., RTX 5090 ≈ $3,5–4,8 тыс., серверная DDR5 ≈ $30–40 за ГБ). В Узбекистане добавляются логистика, таможня и НДС 12%. Альтернатива покупке: аренда GPU-серверов в ЦОД.</p>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="cta-band">
+  <div class="wrap cta-band__inner">
+    <div>
+      <h2 class="h2">Сделайте шаг к собственному<br/>корпоративному ИИ</h2>
+      <p class="text">Поможем определить, какая конфигурация подойдёт вашему бизнесу</p>
+    </div>
+    <div class="cta-band__btns">
+      <a href="#calc" class="btn btn--navy btn--arrow btn--wide">Рассчитать <span class="arrow arrow--white"></span></a>
+      <a href="#contact" class="btn btn--outline btn--wide">Получить консультацию</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MATERIALS ============ -->
+<section class="section" id="materials">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="h2">Полезные материалы</h2>
+      <a href="https://github.com/zhumaniezov/ai-for-company/tree/main/docs" target="_blank" rel="noopener" class="btn btn--navy btn--arrow">Все материалы <span class="arrow arrow--white"></span></a>
+    </div>
+    <div class="materials">
+      <a class="material" href="https://github.com/zhumaniezov/ai-for-company/blob/main/docs/models-and-hardware.md" target="_blank" rel="noopener"><h3>Справочник локальных LLM</h3><p>Все актуальные open-weight модели: параметры, лицензии, сколько нужно видеопамяти</p></a>
+      <a class="material" href="https://github.com/zhumaniezov/ai-for-company/blob/main/docs/models-and-hardware.md#3-лицензии-что-можно-ставить-у-клиента" target="_blank" rel="noopener"><h3>Лицензии open-weight моделей</h3><p>Какие модели можно легально ставить у клиента, а где есть ограничения</p></a>
+      <a class="material" href="https://github.com/zhumaniezov/ai-for-company/blob/main/docs/models-and-hardware.md#2-правила-оценки-память-moe-kv-кэш-движки" target="_blank" rel="noopener"><h3>Как подобрать сервер под LLM</h3><p>Параметры модели, VRAM, квантизация и число пользователей: простые правила</p></a>
+      <a class="material" href="#faq"><h3>RAG или дообучение?</h3><p>Чем отличаются два способа «научить» ИИ работать с вашей компанией</p></a>
+      <a class="material" href="#why"><h3>Локальный ИИ и закон о персональных данных</h3><p>Что изменилось после поправок 2026 года и что по-прежнему нужно хранить в Узбекистане</p></a>
+      <a class="material" href="#process"><h3>Почему внедрение длится месяцы</h3><p>Из чего складывается проект и где реальная ценность</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section--blue" id="faq">
+  <div class="wrap">
+    <h2 class="h2">Частые вопросы</h2>
+    <div class="faq">
+      <details><summary>Насколько локальная модель хуже ChatGPT?</summary><p>Для большинства рабочих задач (ответы по документам, письма, аналитика, код) современные open-weight модели вроде DeepSeek V4 и Qwen3.8 близки к облачным флагманам. А на вопросах о вашей компании они часто точнее, потому что подключены к вашим документам.</p></details>
+      <details><summary>Почему внедрение занимает так долго?</summary><p>Поставить модель можно за пару дней. Долго и ценно другое: собрать и почистить документы, настроить права доступа, интегрироваться с 1С и CRM, дообучить модель, научить людей и встроить ИИ в процессы. Поэтому сначала делаем пилот за 6–10 недель, а затем масштабируем.</p></details>
+      <details><summary>Обязательно покупать сервер?</summary><p>Нет. Для пилота можно арендовать GPU-сервер в дата-центре или использовать имеющееся оборудование. Покупка выгоднее при постоянной нагрузке и строгих требованиях к безопасности.</p></details>
+      <details><summary>Что значит «обучить ИИ под компанию»?</summary><p>Есть два уровня. Первый: база знаний (RAG). Модель ищет ответ в ваших документах и даёт ссылку на источник, а изменения в документах подхватываются сразу. Второй: дообучение (fine-tuning). Модель учится вашей терминологии, стилю и специфичным задачам. В большинстве проектов начинаем с RAG.</p></details>
+      <details><summary>Будет ли модель понимать узбекский язык?</summary><p>Да, но качество у разных моделей разное. На аудите тестируем кандидатов на ваших реальных вопросах и при необходимости дообучаем модель на узбекских текстах и терминологии.</p></details>
+      <details><summary>Кто будет обслуживать систему после внедрения?</summary><p>Мы, по договору сопровождения, или ваша IT-команда: передаём документацию, обучаем администраторов и помогаем вырастить внутреннюю MLOps-экспертизу.</p></details>
+      <details><summary>Работаете только в Узбекистане?</summary><p>Основной фокус: Ташкент и регионы Узбекистана. Проекты в Казахстане, Кыргызстане и других странах СНГ тоже обсуждаем: аудит и разработку ведём удалённо, монтаж делают партнёры на месте.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="wrap contact">
+    <div class="contact__text">
+      <h2 class="h2">Обсудим ваш проект</h2>
+      <p class="text">Расскажите о компании и задачах. Ответим в течение рабочего дня и предложим бесплатную часовую консультацию.</p>
+      <ul class="contact__list" id="contactList"></ul>
+    </div>
+
+    <form class="form" id="leadForm" novalidate>
+      <div class="form__row">
+        <label>Имя*<input name="name" required autocomplete="name" /></label>
+        <label>Компания*<input name="company" required autocomplete="organization" /></label>
+      </div>
+      <div class="form__row">
+        <label>Телефон или Telegram*<input name="contact" required placeholder="+998 __ ___-__-__ / @username" /></label>
+        <label>Сотрудников
+          <select name="size">
+            <option>до 50</option><option selected>50–300</option><option>300–1000</option><option>1000+</option>
+          </select>
+        </label>
+      </div>
+      <label>Тариф
+        <select name="plan" id="planSelect">
+          <option>Пока не знаю, нужна консультация</option>
+          <option>Старт</option><option>Бизнес</option><option>Enterprise</option>
+          <option>Отдельные услуги</option>
+        </select>
+      </label>
+      <fieldset>
+        <legend>Интересует</legend>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="svc" value="Аудит" /><span>Аудит</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Сервер и железо" /><span>Сервер и железо</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="База знаний" /><span>База знаний</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Дообучение" /><span>Дообучение</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Код-ассистент" /><span>Код-ассистент</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Интеграции / агенты" /><span>Интеграции / агенты</span></label>
+        </div>
+      </fieldset>
+      <label>Задача<textarea name="message" id="messageField" rows="4" placeholder="Например: хотим ИИ-ассистента для 200 сотрудников с ответами по регламентам и 1С; данные не должны выходить наружу"></textarea></label>
+      <button type="submit" class="btn btn--navy btn--block btn--arrow">Отправить заявку <span class="arrow arrow--white"></span></button>
+      <p class="form__hint">Нажимая кнопку, вы соглашаетесь на обработку указанных данных для ответа на заявку.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <svg class="footer__lines" viewBox="0 0 1600 700" preserveAspectRatio="none" aria-hidden="true">
+    <g fill="none" stroke="#2f5bff" stroke-opacity=".35" stroke-width="12" stroke-linecap="round">
+      <path d="M400 -10 V420 C400 450 420 470 440 490 V720"/>
+      <path d="M1480 -10 V300 C1480 330 1500 350 1520 370 V720"/>
+    </g>
+  </svg>
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a href="#top" class="logo logo--white"><svg class="logo__icon" viewBox="0 0 40 28" aria-hidden="true"><use href="#i-whale"/></svg><span>SirdoshAI</span></a>
+      <p>Внедрение локального ИИ для компаний</p>
+      <p class="muted">Ташкент, Узбекистан</p>
+      <div id="footerContacts"></div>
+      <p class="footer__copy">© <span id="year"></span> Sirdosh AI<br/><span class="muted">Цены на сайте носят информационный характер и не являются публичной офертой.</span></p>
+    </div>
+    <div class="footer__col">
+      <h4>Услуги</h4>
+      <a href="#services">AI-аудит и стратегия</a><a href="#services">Подбор и поставка железа</a><a href="#services">Развёртывание LLM</a><a href="#services">База знаний (RAG)</a><a href="#services">Дообучение моделей</a><a href="#services">Интеграции и агенты</a>
+    </div>
+    <div class="footer__col">
+      <h4>Тарифы</h4>
+      <a href="#pricing">Старт</a><a href="#pricing">Бизнес</a><a href="#pricing">Enterprise</a><a href="#pricing">Сопровождение</a><a href="#calc">Калькулятор</a>
+    </div>
+    <div class="footer__col">
+      <h4>Ресурсы</h4>
+      <a href="#stack">Модели и железо</a><a href="#materials">Материалы</a><a href="#faq">FAQ</a><a href="#contact">Контакты</a>
+    </div>
+  </div>
+</footer>
+
+<a href="#contact" class="float-btn"><span class="float-btn__q">?</span>Задать вопрос</a>
+
+<!-- Modal -->
+<div class="modal" id="modal" hidden>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal__close" id="modalClose" aria-label="Закрыть">×</button>
+    <h3 id="modalTitle">Заявка готова</h3>
+    <p id="modalText">Отправьте её удобным способом:</p>
+    <pre class="modal__pre" id="modalPre"></pre>
+    <div class="modal__actions" id="modalActions"></div>
+  </div>
+</div>
+
+<!-- SVG sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-whale" viewBox="0 0 40 28">
+    <path d="M3 17c0-5.5 4.6-9 10.6-9 5.4 0 8.3 2.6 10.7 3.2 1.9.5 3.2-.6 3.9-2.5L26.6 5.2c2 .8 3.6 2.2 4.6 4 1.2-2 2.9-3.1 4.6-3.4l-1.7 3.4c-.9 2.2-2.6 4-4.8 5.3C26.6 17.7 21 22 13.6 22 7.6 22 3 20.2 3 17Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="9.5" cy="15.5" r="1.4" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="21" r="13"/><path d="M31 31l10 10"/></g></symbol>
+  <symbol id="i-server" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="36" height="14" rx="5"/><rect x="6" y="28" width="36" height="14" rx="5"/><path d="M13 13h.01M13 35h.01M21 13h12M21 35h12"/></g></symbol>
+  <symbol id="i-chat" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6c10 0 18 7 18 16s-8 16-18 16c-2.3 0-4.5-.4-6.5-1L8 41l2.6-8.2C7.7 30 6 26.2 6 22 6 13 14 6 24 6Z"/><path d="M16 19h16M16 26h10"/></g></symbol>
+  <symbol id="i-code" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-4 0-6 2-6 6v5c0 3-2 5-4 5 2 0 4 2 4 5v5c0 4 2 6 6 6M32 8c4 0 6 2 6 6v5c0 3 2 5 4 5-2 0-4 2-4 5v5c0 4-2 6-6 6"/><path d="M27 16l-6 16"/></g></symbol>
+  <symbol id="i-pulse" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="36" height="36" rx="9"/><path d="M6 25h9l4-8 6 15 4-7h13"/></g></symbol>
+</svg>
+
+<script src="app.js"></script>
+</body>
+</html>
