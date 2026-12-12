@@ -12,7 +12,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -45,23 +45,29 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero">
-  <svg class="hero__lines" viewBox="0 0 520 300" aria-hidden="true">
-    <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M150 -10 V120 C150 140 160 150 175 162 L240 214 C255 226 262 236 262 256 V320" stroke-opacity=".28" stroke-width="10"/>
-      <path d="M210 -10 V60" stroke-opacity=".5" stroke-width="10"/>
-      <path d="M268 -10 V150" stroke-opacity=".85" stroke-width="10"/>
-      <path d="M470 -10 V170 C470 190 462 200 448 214 L420 240" stroke-opacity=".3" stroke-width="10"/>
+  <svg class="hero__sonar" viewBox="0 0 640 640" aria-hidden="true">
+    <g fill="none" stroke="#fff" stroke-linecap="round">
+      <circle class="ping" cx="640" cy="0" r="120" stroke-width="2"/>
+      <circle cx="640" cy="0" r="130" stroke-width="7" stroke-opacity=".7" stroke-dasharray="120 26 30 26"/>
+      <circle class="ring ring--a" cx="640" cy="0" r="215" stroke-width="7" stroke-opacity=".5" stroke-dasharray="220 30 60 30 14 30"/>
+      <circle class="ring ring--b" cx="640" cy="0" r="300" stroke-width="7" stroke-opacity=".34" stroke-dasharray="300 34 90 34"/>
+      <circle class="ring ring--a" cx="640" cy="0" r="385" stroke-width="7" stroke-opacity=".22" stroke-dasharray="160 36 380 36 40 36"/>
+      <circle cx="640" cy="0" r="470" stroke-width="7" stroke-opacity=".13" stroke-dasharray="420 40 120 40"/>
     </g>
+    <g fill="#fff"><circle cx="452" cy="160" r="6"/><circle cx="380" cy="300" r="4" fill-opacity=".7"/><circle cx="560" cy="360" r="5" fill-opacity=".5"/></g>
   </svg>
   <img class="hero__whale" src="assets/whale-hero.webp" alt="" width="1532" height="1018" fetchpriority="high" />
 
   <div class="hero__grid">
-    <h1 class="hero__title">Собственный ИИ<br/>для вашей компании.<br/>Данные остаются у вас</h1>
+    <div class="hero__copy">
+      <p class="hero__eyebrow"><i></i>On-premise LLM · Ташкент</p>
+      <h1 class="hero__title">Собственный ИИ<br/>для вашей компании.<br/>Данные остаются у вас</h1>
+    </div>
 
     <div class="hero__cards">
-      <a class="hcard hcard--white" href="#stack">
+      <a class="hcard hcard--glass" href="#stack">
         <p class="hcard__title">DeepSeek V4 Flash, Gemma 4, gpt-oss: запускаем современные open-weight модели на вашем сервере, без передачи данных в облако</p>
-        <span class="arrow arrow--navy" aria-hidden="true"></span>
+        <span class="arrow arrow--white" aria-hidden="true"></span>
       </a>
       <a class="hcard hcard--navy" href="#pricing">
         <span class="tag tag--white">Пилот</span>
@@ -77,14 +83,14 @@
 <section class="section" id="about">
   <div class="wrap split">
     <div class="split__text">
-      <h2 class="h2">Полный цикл внедрения локального ИИ</h2>
+      <h2 class="h2" data-eyebrow="01 · О компании">Полный цикл внедрения локального ИИ</h2>
       <p class="text">Cetus AI проектирует и внедряет корпоративные языковые модели на оборудовании заказчика: оцениваем бизнес и процессы, подбираем серверы и GPU, разворачиваем модель, подключаем документы и системы компании, обучаем сотрудников и сопровождаем систему.</p>
       <a href="#services" class="btn btn--navy btn--arrow">Об услугах <span class="arrow arrow--white"></span></a>
     </div>
     <div class="stats">
       <div class="stat"><b>0 байт</b><span>данных уходит во внешние облака: всё работает в контуре компании</span></div>
       <div class="stat"><b>6–10 нед</b><span>до работающего пилота на одном отделе</span></div>
-      <div class="stat"><b>UZ·RU·EN</b><span>ассистент отвечает на узбекском, русском и английском</span></div>
+      <div class="stat"><b>100+</b><span>языков: ассистент говорит на языке ваших сотрудников, от узбекского и русского до китайского и корейского</span></div>
       <div class="stat"><b>8</b><span>направлений работ: от аудита до сопровождения</span></div>
     </div>
   </div>
@@ -93,19 +99,19 @@
 <!-- ============ MODELS WALL ============ -->
 <section class="section section--tight section--rounded-bottom">
   <div class="wrap">
-    <h2 class="h2">Работаем с ведущими<br/>open-weight моделями</h2>
+    <h2 class="h2" data-eyebrow="02 · Модели">Работаем с ведущими<br/>open-weight моделями</h2>
   </div>
   <div class="wall" aria-label="Модели">
     <div class="wall__row">
       <div class="wall__track">
-        <span class="wm wm--1">DeepSeek</span><span class="wm wm--2">Qwen</span><span class="wm wm--3">Kimi</span><span class="wm wm--4">GLM</span><span class="wm wm--5">gpt‑oss</span><span class="wm wm--6">Gemma</span><span class="wm wm--7">Llama</span>
-        <span class="wm wm--1">DeepSeek</span><span class="wm wm--2">Qwen</span><span class="wm wm--3">Kimi</span><span class="wm wm--4">GLM</span><span class="wm wm--5">gpt‑oss</span><span class="wm wm--6">Gemma</span><span class="wm wm--7">Llama</span>
+        <span class="wm"><img src="assets/models/deepseek.svg" alt="" width="34" height="34" loading="lazy" />DeepSeek</span><span class="wm"><img src="assets/models/qwen.svg" alt="" width="34" height="34" loading="lazy" />Qwen</span><span class="wm"><img src="assets/models/kimi.svg" alt="" width="34" height="34" loading="lazy" />Kimi</span><span class="wm"><img src="assets/models/glm.svg" alt="" width="34" height="34" loading="lazy" />GLM</span><span class="wm"><img src="assets/models/openai.svg" alt="" width="34" height="34" loading="lazy" />gpt‑oss</span><span class="wm"><img src="assets/models/gemma.svg" alt="" width="34" height="34" loading="lazy" />Gemma</span><span class="wm"><img src="assets/models/meta.svg" alt="" width="34" height="34" loading="lazy" />Llama</span>
+        <span class="wm"><img src="assets/models/deepseek.svg" alt="" width="34" height="34" loading="lazy" />DeepSeek</span><span class="wm"><img src="assets/models/qwen.svg" alt="" width="34" height="34" loading="lazy" />Qwen</span><span class="wm"><img src="assets/models/kimi.svg" alt="" width="34" height="34" loading="lazy" />Kimi</span><span class="wm"><img src="assets/models/glm.svg" alt="" width="34" height="34" loading="lazy" />GLM</span><span class="wm"><img src="assets/models/openai.svg" alt="" width="34" height="34" loading="lazy" />gpt‑oss</span><span class="wm"><img src="assets/models/gemma.svg" alt="" width="34" height="34" loading="lazy" />Gemma</span><span class="wm"><img src="assets/models/meta.svg" alt="" width="34" height="34" loading="lazy" />Llama</span>
       </div>
     </div>
     <div class="wall__row wall__row--rev">
       <div class="wall__track">
-        <span class="wm wm--3">Mistral</span><span class="wm wm--5">MiniMax</span><span class="wm wm--1">Nemotron</span><span class="wm wm--6">Phi</span><span class="wm wm--2">Granite</span><span class="wm wm--4">vLLM</span><span class="wm wm--7">Ollama</span>
-        <span class="wm wm--3">Mistral</span><span class="wm wm--5">MiniMax</span><span class="wm wm--1">Nemotron</span><span class="wm wm--6">Phi</span><span class="wm wm--2">Granite</span><span class="wm wm--4">vLLM</span><span class="wm wm--7">Ollama</span>
+        <span class="wm"><img src="assets/models/mistral.svg" alt="" width="34" height="34" loading="lazy" />Mistral</span><span class="wm"><img src="assets/models/minimax.svg" alt="" width="34" height="34" loading="lazy" />MiniMax</span><span class="wm"><img src="assets/models/nvidia.svg" alt="" width="34" height="34" loading="lazy" />Nemotron</span><span class="wm"><img src="assets/models/microsoft.svg" alt="" width="34" height="34" loading="lazy" />Phi</span><span class="wm"><img src="assets/models/ibm.svg" alt="" width="34" height="34" loading="lazy" />Granite</span><span class="wm"><img src="assets/models/vllm.svg" alt="" width="34" height="34" loading="lazy" />vLLM</span><span class="wm"><img src="assets/models/ollama.svg" alt="" width="34" height="34" loading="lazy" />Ollama</span>
+        <span class="wm"><img src="assets/models/mistral.svg" alt="" width="34" height="34" loading="lazy" />Mistral</span><span class="wm"><img src="assets/models/minimax.svg" alt="" width="34" height="34" loading="lazy" />MiniMax</span><span class="wm"><img src="assets/models/nvidia.svg" alt="" width="34" height="34" loading="lazy" />Nemotron</span><span class="wm"><img src="assets/models/microsoft.svg" alt="" width="34" height="34" loading="lazy" />Phi</span><span class="wm"><img src="assets/models/ibm.svg" alt="" width="34" height="34" loading="lazy" />Granite</span><span class="wm"><img src="assets/models/vllm.svg" alt="" width="34" height="34" loading="lazy" />vLLM</span><span class="wm"><img src="assets/models/ollama.svg" alt="" width="34" height="34" loading="lazy" />Ollama</span>
       </div>
     </div>
   </div>
@@ -114,7 +120,7 @@
 <!-- ============ WHY (BENTO) ============ -->
 <section class="section section--blue" id="why">
   <div class="wrap">
-    <h2 class="h2">Безопасный ИИ для работы<br/>с конфиденциальными данными</h2>
+    <h2 class="h2" data-eyebrow="03 · Безопасность">Безопасный ИИ для работы<br/>с конфиденциальными данными</h2>
     <div class="bento">
       <article class="bento__main">
         <h3 class="bento__title">Локальная LLM-платформа</h3>
@@ -131,7 +137,7 @@
       <article class="tile"><h3>Air‑gap</h3><p>возможна полная изоляция от интернета</p></article>
       <article class="tile tile--sm"><h3>Регуляторика</h3><p>банковская тайна, локализация биометрии и данных абонентов</p></article>
       <article class="tile tile--sm"><h3>Свои данные</h3><p>ответы по вашим регламентам и 1С, со ссылкой на источник</p></article>
-      <article class="tile tile--sm"><h3>Узбекский</h3><p>модели под UZ (латиница и кириллица), RU, EN</p></article>
+      <article class="tile tile--sm"><h3>Любой язык</h3><p>узбекский (латиница и кириллица), русский, английский, китайский, корейский и другие: под задачи компании</p></article>
       <article class="tile tile--wide"><h3>Независимость</h3><p>от блокировок, санкций и изменения цен зарубежных облачных сервисов</p></article>
       <a class="tile tile--navy" href="#pricing"><h3>Смотреть тарифы</h3><span class="arrow arrow--white"></span></a>
     </div>
@@ -142,7 +148,7 @@
 <section class="section" id="services">
   <div class="wrap">
     <div class="head-row">
-      <h2 class="h2">Услуги по внедрению<br/>локального ИИ</h2>
+      <h2 class="h2" data-eyebrow="04 · Услуги">Услуги по внедрению<br/>локального ИИ</h2>
       <a href="#pricing" class="btn btn--navy btn--arrow">Прайс-лист <span class="arrow arrow--white"></span></a>
     </div>
     <div class="eco">
@@ -156,7 +162,7 @@
 <section class="section" id="process">
   <div class="wrap">
     <div class="head-row">
-      <h2 class="h2">Внедрение занимает месяцы,<br/>поэтому идём этапами</h2>
+      <h2 class="h2" data-eyebrow="05 · Этапы">Внедрение занимает месяцы,<br/>поэтому идём этапами</h2>
       <a href="#contact" class="btn btn--navy btn--arrow">Начать с аудита <span class="arrow arrow--white"></span></a>
     </div>
     <div class="steps">
@@ -198,7 +204,7 @@
 <section class="cta-art">
   <div class="wrap cta-art__inner">
     <div>
-      <h2 class="h2">Поможем подобрать<br/>конфигурацию под ваш бизнес</h2>
+      <h2 class="h2" data-eyebrow="Консультация">Поможем подобрать<br/>конфигурацию под ваш бизнес</h2>
       <p class="text">Оставьте заявку: проведём бесплатную часовую консультацию и предварительно оценим сервер, модели и бюджет</p>
       <a href="#contact" class="btn btn--navy">Получить консультацию</a>
     </div>
@@ -210,7 +216,7 @@
 <section class="section" id="pricing">
   <div class="wrap">
     <div class="head-row">
-      <h2 class="h2">Пакеты внедрения</h2>
+      <h2 class="h2" data-eyebrow="06 · Тарифы">Пакеты внедрения</h2>
       <p class="text text--right">Цены ориентировочные, в USD, за услуги без стоимости оборудования. Точная смета после аудита. Оплата этапами: 30% / 40% / 30%</p>
     </div>
 
@@ -315,7 +321,7 @@
 <section class="section section--blue section--rounded" id="calc">
   <div class="wrap">
     <div class="head-row">
-      <h2 class="h2">Рассчитайте внедрение</h2>
+      <h2 class="h2" data-eyebrow="07 · Калькулятор">Рассчитайте внедрение</h2>
       <p class="text text--right">Ориентировочная оценка за минуту. Точная смета после аудита</p>
     </div>
 
@@ -387,7 +393,7 @@
 <!-- ============ SCENARIO (CASE-STYLE) ============ -->
 <section class="section" id="scenario">
   <div class="wrap">
-    <h2 class="h2">Типовой сценарий внедрения</h2>
+    <h2 class="h2" data-eyebrow="08 · Сценарии">Типовой сценарий внедрения</h2>
     <div class="cases-tabs" id="caseTabs">
       <button class="is-active" data-case="0">Банк</button>
       <button data-case="1">Производство</button>
@@ -402,7 +408,7 @@
 <section class="section section--blue" id="stack">
   <div class="wrap">
     <div class="head-row">
-      <h2 class="h2">Модели и оборудование</h2>
+      <h2 class="h2" data-eyebrow="09 · Железо">Модели и оборудование</h2>
       <a href="#materials" class="btn btn--navy btn--arrow">Полный справочник <span class="arrow arrow--white"></span></a>
     </div>
     <p class="text lead-gap">Подбираем модель под задачу и бюджет, а не наоборот. Используем только open-weight модели, которые можно легально запускать у себя. Данные на декабрь 2026; финальный выбор делаем на аудите после тестов на ваших вопросах.</p>
@@ -453,7 +459,7 @@
 <section class="cta-band">
   <div class="wrap cta-band__inner">
     <div>
-      <h2 class="h2">Сделайте шаг к собственному<br/>корпоративному ИИ</h2>
+      <h2 class="h2" data-eyebrow="Старт">Сделайте шаг к собственному<br/>корпоративному ИИ</h2>
       <p class="text">Поможем определить, какая конфигурация подойдёт вашему бизнесу</p>
     </div>
     <div class="cta-band__btns">
@@ -467,7 +473,7 @@
 <section class="section" id="materials">
   <div class="wrap">
     <div class="head-row">
-      <h2 class="h2">Полезные материалы</h2>
+      <h2 class="h2" data-eyebrow="10 · Материалы">Полезные материалы</h2>
       <a href="https://github.com/zhumaniezov/cetus-ai/tree/main/docs" target="_blank" rel="noopener" class="btn btn--navy btn--arrow">Все материалы <span class="arrow arrow--white"></span></a>
     </div>
     <div class="materials">
@@ -484,13 +490,13 @@
 <!-- ============ FAQ ============ -->
 <section class="section section--blue" id="faq">
   <div class="wrap">
-    <h2 class="h2">Частые вопросы</h2>
+    <h2 class="h2" data-eyebrow="11 · FAQ">Частые вопросы</h2>
     <div class="faq">
       <details><summary>Насколько локальная модель хуже ChatGPT?</summary><p>Для большинства рабочих задач (ответы по документам, письма, аналитика, код) современные open-weight модели вроде DeepSeek V4 и Qwen3.8 близки к облачным флагманам. А на вопросах о вашей компании они часто точнее, потому что подключены к вашим документам.</p></details>
       <details><summary>Почему внедрение занимает так долго?</summary><p>Поставить модель можно за пару дней. Долго и ценно другое: собрать и почистить документы, настроить права доступа, интегрироваться с 1С и CRM, дообучить модель, научить людей и встроить ИИ в процессы. Поэтому сначала делаем пилот за 6–10 недель, а затем масштабируем.</p></details>
       <details><summary>Обязательно покупать сервер?</summary><p>Нет. Для пилота можно арендовать GPU-сервер в дата-центре или использовать имеющееся оборудование. Покупка выгоднее при постоянной нагрузке и строгих требованиях к безопасности.</p></details>
       <details><summary>Что значит «обучить ИИ под компанию»?</summary><p>Есть два уровня. Первый: база знаний (RAG). Модель ищет ответ в ваших документах и даёт ссылку на источник, а изменения в документах подхватываются сразу. Второй: дообучение (fine-tuning). Модель учится вашей терминологии, стилю и специфичным задачам. В большинстве проектов начинаем с RAG.</p></details>
-      <details><summary>Будет ли модель понимать узбекский язык?</summary><p>Да, но качество у разных моделей разное. На аудите тестируем кандидатов на ваших реальных вопросах и при необходимости дообучаем модель на узбекских текстах и терминологии.</p></details>
+      <details><summary>На каких языках будет работать ассистент?</summary><p>На любых, которые нужны компании: узбекском, русском, английском, китайском, корейском, немецком, французском и других. Современные open-weight модели поддерживают 100+ языков, но качество на каждом языке у разных моделей разное. На аудите тестируем кандидатов на ваших реальных вопросах и при необходимости дообучаем модель на текстах и терминологии нужного языка, например узбекского.</p></details>
       <details><summary>Кто будет обслуживать систему после внедрения?</summary><p>Мы, по договору сопровождения, или ваша IT-команда: передаём документацию, обучаем администраторов и помогаем вырастить внутреннюю MLOps-экспертизу.</p></details>
       <details><summary>Работаете только в Узбекистане?</summary><p>Основной фокус: Ташкент и регионы Узбекистана. Проекты в Казахстане, Кыргызстане и других странах СНГ тоже обсуждаем: аудит и разработку ведём удалённо, монтаж делают партнёры на месте.</p></details>
     </div>
@@ -501,7 +507,7 @@
 <section class="section" id="contact">
   <div class="wrap contact">
     <div class="contact__text">
-      <h2 class="h2">Обсудим ваш проект</h2>
+      <h2 class="h2" data-eyebrow="12 · Контакты">Обсудим ваш проект</h2>
       <p class="text">Расскажите о компании и задачах. Ответим в течение рабочего дня и предложим бесплатную часовую консультацию.</p>
       <ul class="contact__list" id="contactList"></ul>
     </div>
@@ -548,10 +554,12 @@
 
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
-  <svg class="footer__lines" viewBox="0 0 1600 700" preserveAspectRatio="none" aria-hidden="true">
-    <g fill="none" stroke="#2f5bff" stroke-opacity=".35" stroke-width="12" stroke-linecap="round">
-      <path d="M400 -10 V420 C400 450 420 470 440 490 V720"/>
-      <path d="M1480 -10 V300 C1480 330 1500 350 1520 370 V720"/>
+  <svg class="footer__waves" viewBox="0 0 1600 420" preserveAspectRatio="none" aria-hidden="true">
+    <g fill="none" stroke="#5c83e7" stroke-linecap="round" stroke-width="3">
+      <path d="M-20 120 C 180 60 360 180 560 120 S 940 60 1140 120 S 1460 180 1620 110" stroke-opacity=".28" stroke-dasharray="380 26 90 26"/>
+      <path d="M-20 200 C 200 140 380 260 600 200 S 980 140 1180 200 S 1480 250 1620 190" stroke-opacity=".22" stroke-dasharray="520 30 60 30"/>
+      <path d="M-20 280 C 220 220 400 330 640 280 S 1020 220 1220 280 S 1500 330 1620 270" stroke-opacity=".16" stroke-dasharray="260 28 160 28"/>
+      <path d="M-20 360 C 240 300 420 410 680 360 S 1060 300 1260 360 S 1520 410 1620 350" stroke-opacity=".1"/>
     </g>
   </svg>
   <div class="wrap footer__grid">
