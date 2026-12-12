@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cetus AI — on-premise AI for companies in Uzbekistan</title>
+  <meta name="description" content="On-premise AI for your company: audit, server and GPU sizing, open-source LLM deployment, knowledge base, fine-tuning, 1C and Bitrix24 integrations, support. Tashkent, Uzbekistan." />
+  <meta property="og:title" content="Cetus AI — your AI, your data, your server" />
+  <meta property="og:description" content="Turnkey on-premise LLMs for businesses in Uzbekistan: from audit and hardware to training the model on your documents." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <link rel="alternate" hreflang="ru" href="https://zhumaniezov.github.io/cetus-ai/" />
+  <link rel="alternate" hreflang="en" href="https://zhumaniezov.github.io/cetus-ai/en/" />
+  <link rel="alternate" hreflang="uz" href="https://zhumaniezov.github.io/cetus-ai/uz/" />
+  <link rel="alternate" hreflang="x-default" href="https://zhumaniezov.github.io/cetus-ai/" />
+  <meta name="theme-color" content="#142D99" />
+  <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="#top" class="logo" aria-label="Cetus AI">
+      <span class="logo__icon" aria-hidden="true"></span>
+      <span>CetusAI</span>
+    </a>
+    <nav class="nav" id="navLinks">
+      <a href="#services">Services <i class="chev"></i></a>
+      <a href="#process">Process</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#calc">Calculator</a>
+      <a href="#stack">Models & hardware</a>
+      <a href="#materials">Materials</a>
+      <span class="nav__sep" aria-hidden="true"></span>
+      <a href="#faq">FAQ</a>
+      <div class="lang lang--menu" role="group" aria-label="Site language"><a href="../" hreflang="ru" lang="ru">RU</a><a href="./" hreflang="en" lang="en" aria-current="page">EN</a><a href="../uz/" hreflang="uz" lang="uz">UZ</a></div>
+    </nav>
+    <div class="header__right">
+      <div class="lang" role="group" aria-label="Site language"><a href="../" hreflang="ru" lang="ru">RU</a><a href="./" hreflang="en" lang="en" aria-current="page">EN</a><a href="../uz/" hreflang="uz" lang="uz">UZ</a></div>
+      <a href="#contact" class="btn btn--navy btn--xs">Discuss a project</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <svg class="hero__sonar" viewBox="0 0 640 640" aria-hidden="true">
+    <g fill="none" stroke="#fff" stroke-linecap="round">
+      <circle class="ping" cx="640" cy="0" r="120" stroke-width="2"/>
+      <circle cx="640" cy="0" r="130" stroke-width="7" stroke-opacity=".7" stroke-dasharray="120 26 30 26"/>
+      <circle class="ring ring--a" cx="640" cy="0" r="215" stroke-width="7" stroke-opacity=".5" stroke-dasharray="220 30 60 30 14 30"/>
+      <circle class="ring ring--b" cx="640" cy="0" r="300" stroke-width="7" stroke-opacity=".34" stroke-dasharray="300 34 90 34"/>
+      <circle class="ring ring--a" cx="640" cy="0" r="385" stroke-width="7" stroke-opacity=".22" stroke-dasharray="160 36 380 36 40 36"/>
+      <circle cx="640" cy="0" r="470" stroke-width="7" stroke-opacity=".13" stroke-dasharray="420 40 120 40"/>
+    </g>
+    <g fill="#fff"><circle cx="452" cy="160" r="6"/><circle cx="380" cy="300" r="4" fill-opacity=".7"/><circle cx="560" cy="360" r="5" fill-opacity=".5"/></g>
+  </svg>
+  <img class="hero__whale" src="../assets/whale-hero.webp" alt="" width="1532" height="1018" fetchpriority="high" />
+
+  <div class="hero__grid">
+    <div class="hero__copy">
+      <h1 class="hero__title">Your own AI<br/>for your company</h1>
+    </div>
+
+    <div class="hero__cards">
+      <a class="hcard hcard--glass" href="#stack">
+        <p class="hcard__title">DeepSeek V4 Flash, Gemma 4, gpt-oss: we run modern open-weight models on your server, with no data sent to the cloud</p>
+        <span class="arrow arrow--white" aria-hidden="true"></span>
+      </a>
+      <a class="hcard hcard--navy" href="#pricing">
+        <span class="tag tag--white">Pilot</span>
+        <p class="hcard__title">Corporate AI assistant in 6–10 weeks</p>
+        <p class="hcard__sub">Chat and document knowledge base for one department, on your hardware</p>
+        <span class="arrow arrow--white" aria-hidden="true"></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT + STATS ============ -->
+<section class="section" id="about">
+  <div class="wrap split">
+    <div class="split__text">
+      <h2 class="h2">End-to-end on-premise AI deployment</h2>
+      <p class="text">Cetus AI designs and deploys enterprise language models on the client's own hardware: we assess your business and processes, size servers and GPUs, deploy the model, connect company documents and systems, train your staff and support the system.</p>
+      <a href="#services" class="btn btn--navy btn--arrow">About our services <span class="arrow arrow--white"></span></a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>0 bytes</b><span>of data goes to external clouds: everything runs inside your company perimeter</span></div>
+      <div class="stat"><b>6–10 wks</b><span>to a working pilot in one department</span></div>
+      <div class="stat"><b>100+</b><span>languages: the assistant speaks your employees' language, from Uzbek and Russian to Chinese and Korean</span></div>
+      <div class="stat"><b>8</b><span>service areas: from audit to support</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MODELS WALL ============ -->
+<section class="section section--tight section--rounded-bottom">
+  <div class="wrap">
+    <h2 class="h2">Working with leading<br/>open-weight models</h2>
+  </div>
+  <div class="wall" aria-label="Models">
+    <div class="wall__row">
+      <div class="wall__track">
+        <span class="wm"><img src="../assets/models/deepseek.svg" alt="" width="34" height="34" loading="lazy" />DeepSeek</span><span class="wm"><img src="../assets/models/qwen.svg" alt="" width="34" height="34" loading="lazy" />Qwen</span><span class="wm"><img src="../assets/models/kimi.svg" alt="" width="34" height="34" loading="lazy" />Kimi</span><span class="wm"><img src="../assets/models/glm.svg" alt="" width="34" height="34" loading="lazy" />GLM</span><span class="wm"><img src="../assets/models/openai.svg" alt="" width="34" height="34" loading="lazy" />gpt‑oss</span><span class="wm"><img src="../assets/models/gemma.svg" alt="" width="34" height="34" loading="lazy" />Gemma</span><span class="wm"><img src="../assets/models/meta.svg" alt="" width="34" height="34" loading="lazy" />Llama</span>
+        <span class="wm"><img src="../assets/models/deepseek.svg" alt="" width="34" height="34" loading="lazy" />DeepSeek</span><span class="wm"><img src="../assets/models/qwen.svg" alt="" width="34" height="34" loading="lazy" />Qwen</span><span class="wm"><img src="../assets/models/kimi.svg" alt="" width="34" height="34" loading="lazy" />Kimi</span><span class="wm"><img src="../assets/models/glm.svg" alt="" width="34" height="34" loading="lazy" />GLM</span><span class="wm"><img src="../assets/models/openai.svg" alt="" width="34" height="34" loading="lazy" />gpt‑oss</span><span class="wm"><img src="../assets/models/gemma.svg" alt="" width="34" height="34" loading="lazy" />Gemma</span><span class="wm"><img src="../assets/models/meta.svg" alt="" width="34" height="34" loading="lazy" />Llama</span>
+      </div>
+    </div>
+    <div class="wall__row wall__row--rev">
+      <div class="wall__track">
+        <span class="wm"><img src="../assets/models/mistral.svg" alt="" width="34" height="34" loading="lazy" />Mistral</span><span class="wm"><img src="../assets/models/minimax.svg" alt="" width="34" height="34" loading="lazy" />MiniMax</span><span class="wm"><img src="../assets/models/nvidia.svg" alt="" width="34" height="34" loading="lazy" />Nemotron</span><span class="wm"><img src="../assets/models/microsoft.svg" alt="" width="34" height="34" loading="lazy" />Phi</span><span class="wm"><img src="../assets/models/ibm.svg" alt="" width="34" height="34" loading="lazy" />Granite</span><span class="wm"><img src="../assets/models/vllm.svg" alt="" width="34" height="34" loading="lazy" />vLLM</span><span class="wm"><img src="../assets/models/ollama.svg" alt="" width="34" height="34" loading="lazy" />Ollama</span>
+        <span class="wm"><img src="../assets/models/mistral.svg" alt="" width="34" height="34" loading="lazy" />Mistral</span><span class="wm"><img src="../assets/models/minimax.svg" alt="" width="34" height="34" loading="lazy" />MiniMax</span><span class="wm"><img src="../assets/models/nvidia.svg" alt="" width="34" height="34" loading="lazy" />Nemotron</span><span class="wm"><img src="../assets/models/microsoft.svg" alt="" width="34" height="34" loading="lazy" />Phi</span><span class="wm"><img src="../assets/models/ibm.svg" alt="" width="34" height="34" loading="lazy" />Granite</span><span class="wm"><img src="../assets/models/vllm.svg" alt="" width="34" height="34" loading="lazy" />vLLM</span><span class="wm"><img src="../assets/models/ollama.svg" alt="" width="34" height="34" loading="lazy" />Ollama</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY (BENTO) ============ -->
+<section class="section section--blue" id="why">
+  <div class="wrap">
+    <h2 class="h2">Secure AI for working<br/>with confidential data</h2>
+    <div class="bento">
+      <article class="bento__main">
+        <h3 class="bento__title">On-premise LLM platform</h3>
+        <div class="bento__inner">
+          <div class="bento__stats">
+            <div><b>100%</b><span>of queries and documents are processed on your server</span></div>
+            <div><b>no limits</b><span>on tokens or users: no per-request fees</span></div>
+          </div>
+          <img class="bento__whale" src="../assets/whale-hero.webp" alt="" loading="lazy" />
+          <a href="#calc" class="playlink"><span class="play"></span>Estimate your budget</a>
+        </div>
+      </article>
+      <article class="tile"><h3>Confidentiality</h3><p>contracts, financials, customer data and code never leave the perimeter</p></article>
+      <article class="tile"><h3>Air‑gap</h3><p>full isolation from the internet is possible</p></article>
+      <article class="tile tile--sm"><h3>Compliance</h3><p>banking secrecy, localization of biometric and subscriber data</p></article>
+      <article class="tile tile--sm"><h3>Your data</h3><p>answers based on your policies and 1C, with source references</p></article>
+      <article class="tile tile--sm"><h3>Any language</h3><p>Uzbek (Latin and Cyrillic), Russian, English, Chinese, Korean and more, as your company needs</p></article>
+      <article class="tile tile--wide"><h3>Independence</h3><p>from blocking, sanctions and price changes of foreign cloud services</p></article>
+      <a class="tile tile--navy" href="#pricing"><h3>View pricing</h3><span class="arrow arrow--white"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES (ECOSYSTEM) ============ -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="h2">On-premise AI<br/>deployment services</h2>
+      <a href="#pricing" class="btn btn--navy btn--arrow">Price list <span class="arrow arrow--white"></span></a>
+    </div>
+    <div class="eco">
+      <div class="eco__tabs" role="tablist" id="ecoTabs"></div>
+      <div class="eco__cards" id="ecoCards"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="h2">Deployment takes months,<br/>so we work in stages</h2>
+      <a href="#contact" class="btn btn--navy btn--arrow">Start with an audit <span class="arrow arrow--white"></span></a>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <svg class="step__icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-search"/></svg>
+        <span class="step__time">2–4 weeks</span>
+        <h3>Audit and design</h3>
+        <p>people, use cases, information security, infrastructure. Deliverables: requirements spec, architecture, hardware spec and budget</p>
+      </article>
+      <article class="step">
+        <svg class="step__icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-server"/></svg>
+        <span class="step__time">2–8 weeks</span>
+        <h3>Infrastructure</h3>
+        <p>purchase or rental of GPU servers, installation, OS, drivers, networking, backup</p>
+      </article>
+      <article class="step">
+        <svg class="step__icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-chat"/></svg>
+        <span class="step__time">6–10 weeks</span>
+        <h3>Department pilot</h3>
+        <p>model, chat and knowledge base for 1–2 departments, measuring answer quality and time saved</p>
+      </article>
+      <article class="step">
+        <svg class="step__icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-code"/></svg>
+        <span class="step__time">2–6 months</span>
+        <h3>Scaling</h3>
+        <p>all departments and data sources, 1C and CRM, model fine-tuning, agents and coding assistant</p>
+      </article>
+      <article class="step">
+        <svg class="step__icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-pulse"/></svg>
+        <span class="step__time">ongoing</span>
+        <h3>Support</h3>
+        <p>staff training, model updates, quality monitoring, SLA</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA WITH 3D WHALE ============ -->
+<section class="cta-art">
+  <div class="wrap cta-art__inner">
+    <div>
+      <h2 class="h2">We'll help you choose<br/>the right configuration for your business</h2>
+      <p class="text">Leave a request: we'll hold a free one-hour consultation and give a preliminary estimate of the server, models and budget</p>
+      <a href="#contact" class="btn btn--navy">Get a consultation</a>
+    </div>
+    <img class="cta-art__whale" src="../assets/whale-hero.webp" alt="" loading="lazy" />
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="h2">Implementation packages</h2>
+      <p class="text text--right">Indicative prices in USD for services, excluding hardware. Exact quote after the audit. Payment in stages: 30% / 40% / 30%</p>
+    </div>
+
+    <div class="plans">
+      <article class="plan">
+        <h3>Start</h3>
+        <p class="plan__for">Pilot · up to 50 employees</p>
+        <div class="plan__price"><small>from</small>$9 500</div>
+        <span class="tag tag--blue">6–8 weeks</span>
+        <ul class="plan__list">
+          <li>Express audit and use-case selection</li>
+          <li>1 GPU server (1–2 × 96 GB)</li>
+          <li>Gemma 4 31B / gpt-oss-120b class model</li>
+          <li>Corporate chat with login access</li>
+          <li>Knowledge base for 1 department (up to 2,000 documents)</li>
+          <li>Staff training: 1 group</li>
+          <li>30 days of post-launch support</li>
+        </ul>
+        <p class="plan__hw">Hardware: ≈ $22–75k or GPU rental in an Uzbekistan data center</p>
+        <button class="btn btn--outline btn--block" data-plan="Start">Choose “Start”</button>
+      </article>
+
+      <article class="plan plan--grad">
+        <span class="plan__badge">Popular</span>
+        <h3>Business</h3>
+        <p class="plan__for">50–300 employees</p>
+        <div class="plan__price"><small>from</small>$38 000</div>
+        <span class="tag tag--white">3–5 months</span>
+        <ul class="plan__list">
+          <li>Full AI audit and requirements spec</li>
+          <li>GPU server with 4–8 × RTX PRO 6000 or 4 × H200</li>
+          <li>2–3 models for your tasks (chat, code, embeddings)</li>
+          <li>SSO / Active Directory, roles and permissions</li>
+          <li>Company-wide knowledge base</li>
+          <li>2 integrations: 1C, Bitrix24 or amoCRM</li>
+          <li>Coding assistant for developers</li>
+          <li>Training: up to 5 groups + “AI champions”</li>
+          <li>3 months of support</li>
+        </ul>
+        <p class="plan__hw">Hardware: ≈ $110–320k</p>
+        <button class="btn btn--white btn--block" data-plan="Business">Choose “Business”</button>
+      </article>
+
+      <article class="plan">
+        <h3>Enterprise</h3>
+        <p class="plan__for">300+ employees · banks, telecom</p>
+        <div class="plan__price"><small>from</small>$120 000</div>
+        <span class="tag tag--blue">6–12+ months</span>
+        <ul class="plan__list">
+          <li>AI strategy and a 1–2 year roadmap</li>
+          <li>HGX 8 × H200 / B200 and up, high availability</li>
+          <li>Flagship models: DeepSeek V4.1 Flash, GLM-5.3, Kimi</li>
+          <li>Fine-tuning on company data</li>
+          <li>AI agents for business processes</li>
+          <li>Air-gap, information security audit, logging</li>
+          <li>Knowledge transfer to an in-house MLOps team</li>
+          <li>Dedicated manager, 24/7 SLA</li>
+        </ul>
+        <p class="plan__hw">Hardware: from $420k per node</p>
+        <button class="btn btn--outline btn--block" data-plan="Enterprise">Choose “Enterprise”</button>
+      </article>
+    </div>
+
+    <h3 class="h3 mt">Post-launch support</h3>
+    <div class="support">
+      <div class="support__item"><b>Basic</b><strong>$700 <small>/ mo</small></strong><span>monitoring, updates, response within 1 business day</span></div>
+      <div class="support__item"><b>Extended</b><strong>$2,500 <small>/ mo</small></strong><span>+ enhancements up to 20 h/mo, new knowledge base sources, 4 h response</span></div>
+      <div class="support__item support__item--navy"><b>Premium</b><strong>from $7,000 <small>/ mo</small></strong><span>+ dedicated engineer, scheduled fine-tuning, 24/7 SLA</span></div>
+    </div>
+
+    <h3 class="h3 mt">Price list for individual services</h3>
+    <div class="table-wrap">
+      <table class="table">
+        <thead><tr><th>Service</th><th>Timeline</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>Consultation (online or in person, Tashkent)</td><td>1 hour</td><td>free</td></tr>
+          <tr><td>Express audit: use cases, hardware assessment, budget (credited toward the project)</td><td>1–2 weeks</td><td>$1 500</td></tr>
+          <tr><td>Full AI audit, architecture and requirements spec</td><td>2–4 weeks</td><td>$3 000 – 6 000</td></tr>
+          <tr><td>Audit for banks and the public sector (Central Bank and information security requirements)</td><td>3–6 weeks</td><td>$8 000 – 15 000</td></tr>
+          <tr><td>GPU server sizing and specification, procurement support</td><td>1–2 weeks</td><td>$1 000 – 2 500</td></tr>
+          <tr><td>LLM deployment, corporate chat and API</td><td>2–4 weeks</td><td>from $5,000</td></tr>
+          <tr><td>Active Directory / SSO login, roles and permissions</td><td>1 week</td><td>from $1,500</td></tr>
+          <tr><td>Knowledge base (RAG): pilot, one department</td><td>3–6 weeks</td><td>from $6,000</td></tr>
+          <tr><td>Knowledge base (RAG): production system for the whole company</td><td>2–4 months</td><td>$15 000 – 40 000</td></tr>
+          <tr><td>Additional source: Confluence, SharePoint, email, shared drives</td><td>1–2 weeks</td><td>from $1,500</td></tr>
+          <tr><td>Embedding model fine-tuning for search (Uzbek / Russian)</td><td>2–4 weeks</td><td>from $5,000</td></tr>
+          <tr><td>LLM fine-tuning (LoRA) for your terminology, after RAG</td><td>4–8 weeks</td><td>from $12,000</td></tr>
+          <tr><td>On-premise coding assistant for developers (IDE)</td><td>2–3 weeks</td><td>from $4,000</td></tr>
+          <tr><td>1C integration</td><td>3–6 weeks</td><td>from $5,000</td></tr>
+          <tr><td>Bitrix24, amoCRM, Telegram integration</td><td>1–3 weeks</td><td>from $2,500 each</td></tr>
+          <tr><td>AI agent for a business process</td><td>4–8 weeks</td><td>from $7,000</td></tr>
+          <tr><td>Staff training (group of up to 15)</td><td>1 day</td><td>$800</td></tr>
+          <tr><td>Specialist hour: middle / senior / architect</td><td>—</td><td>$40 / $60 / $90</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Prices exclude VAT. Hardware, delivery and customs clearance are billed separately per supplier invoices. GPU server delivery takes 4–12 weeks; some NVIDIA models require a US export license.</p>
+  </div>
+</section>
+
+<!-- ============ CALCULATOR ============ -->
+<section class="section section--blue section--rounded" id="calc">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="h2">Estimate your deployment</h2>
+      <p class="text text--right">An indicative estimate in a minute. Exact quote after the audit</p>
+    </div>
+
+    <div class="calc">
+      <form class="calc__form" id="calcForm" onsubmit="return false">
+        <div class="field">
+          <label for="employees">Employees who will use AI: <output id="employeesOut">120</output></label>
+          <input type="range" id="employees" min="0" max="1000" step="1" value="437" />
+          <div class="range-marks"><span style="left:0%">10</span><span style="left:28.2%">50</span><span style="left:59.6%">300</span><span style="left:80.7%">1 000</span><span style="left:100%">3 000</span></div>
+        </div>
+
+        <fieldset class="field">
+          <legend>What you need</legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="uc" value="chat" checked disabled /><span>Corporate chat</span></label>
+            <label class="chip"><input type="checkbox" name="uc" value="rag" checked /><span>Document knowledge base</span></label>
+            <label class="chip"><input type="checkbox" name="uc" value="code" /><span>Coding assistant</span></label>
+            <label class="chip"><input type="checkbox" name="uc" value="agents" /><span>AI agents</span></label>
+            <label class="chip"><input type="checkbox" name="uc" value="finetune" /><span>Model fine-tuning</span></label>
+            <label class="chip"><input type="checkbox" name="uc" value="uzbek" /><span>Focus on Uzbek</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field field--row">
+          <div>
+            <label for="integrations">Integrations (1C, CRM, bots): <output id="integrationsOut">1</output></label>
+            <input type="range" id="integrations" min="0" max="8" step="1" value="1" />
+          </div>
+          <div>
+            <label for="security">Security</label>
+            <select id="security">
+              <option value="std">Standard (internal network)</option>
+              <option value="high">Enhanced (security audit, logs)</option>
+              <option value="airgap">Air-gap (no internet)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="label">Hardware</span>
+          <div class="segmented" role="radiogroup">
+            <label><input type="radio" name="hw" value="buy" checked /><span>Purchase</span></label>
+            <label><input type="radio" name="hw" value="rent" /><span>Data center rental</span></label>
+            <label><input type="radio" name="hw" value="own" /><span>Already in place</span></label>
+          </div>
+        </div>
+      </form>
+
+      <aside class="calc__result" aria-live="polite">
+        <span class="calc__label">Recommended package</span>
+        <b class="calc__tier" id="rTier">Business</b>
+        <dl class="calc__list">
+          <div><dt>Configuration</dt><dd id="rHw">—</dd></div>
+          <div><dt>Models</dt><dd id="rModels">—</dd></div>
+          <div><dt>Deployment timeline</dt><dd id="rTime">—</dd></div>
+        </dl>
+        <div class="calc__money">
+          <div><span>Implementation services</span><b id="rServices">—</b></div>
+          <div><span id="rHwLabel">Hardware</span><b id="rHwCost">—</b></div>
+          <div><span>Support</span><b id="rSupport">—</b></div>
+        </div>
+        <p class="calc__cloud" id="rCloud"></p>
+        <button class="btn btn--white btn--block btn--arrow" id="calcToForm">Send estimate <span class="arrow arrow--navy"></span></button>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SCENARIO (CASE-STYLE) ============ -->
+<section class="section" id="scenario">
+  <div class="wrap">
+    <h2 class="h2">Typical deployment scenario</h2>
+    <div class="cases-tabs" id="caseTabs">
+      <button class="is-active" data-case="0">Bank</button>
+      <button data-case="1">Manufacturing</button>
+      <button data-case="2">IT company</button>
+    </div>
+    <div class="case" id="caseBox"></div>
+    <p class="note">Illustration: typical project parameters for the segment, not data from a specific client.</p>
+  </div>
+</section>
+
+<!-- ============ STACK ============ -->
+<section class="section section--blue" id="stack">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="h2">Models and hardware</h2>
+      <a href="#materials" class="btn btn--navy btn--arrow">Full reference <span class="arrow arrow--white"></span></a>
+    </div>
+    <p class="text lead-gap">We choose the model to fit the task and budget, not the other way around. We use only open-weight models that can be legally run on your own premises. Data as of December 2026; the final choice is made during the audit after testing on your questions.</p>
+
+    <div class="table-wrap table-wrap--white">
+      <table class="table table--models">
+        <thead><tr><th>Model</th><th>Parameters</th><th>Use case</th><th>Minimum hardware</th><th>License</th></tr></thead>
+        <tbody>
+          <tr><td><b>gpt-oss-20b</b>, <b>Gemma 4</b> (E4B–12B)</td><td>4–21B</td><td>Lightweight assistant, drafts, classification</td><td>1 GPU 16–32 GB</td><td>Apache 2.0</td></tr>
+          <tr><td><b>Gemma 4 31B</b>, <b>Qwen3.8-27B</b></td><td>27–31B (dense)</td><td>General-purpose: chat, documents, code. Gemma is noticeably better in Uzbek</td><td>1 × RTX 5090 (4-bit) or 1 × RTX PRO 6000</td><td>Apache 2.0</td></tr>
+          <tr><td><b>gpt-oss-120b</b></td><td>117B (MoE, 5.1B active)</td><td>Reasoning, analytics, agents</td><td>1 GPU 80–96 GB</td><td>Apache 2.0</td></tr>
+          <tr><td><b>DeepSeek V4 Flash</b></td><td>284B (MoE, 13B active)</td><td>Flagship quality, one of the best in Uzbek</td><td>8 × RTX PRO 6000 or 4–8 × H200</td><td>MIT</td></tr>
+          <tr><td><b>GLM-5.3-Flash</b></td><td>320B (MoE, 18B active)</td><td>Code and agentic tasks</td><td>8 × RTX PRO 6000 or 4 × H200</td><td>MIT</td></tr>
+          <tr><td><b>DeepSeek V4.1 Flash</b></td><td>552B (MoE, 8–16B active)</td><td>Best open-weight result in Uzbek (UzLiB)</td><td>8 × H200 or 4 × B200</td><td>MIT</td></tr>
+          <tr><td><b>Kimi K2.5</b>, <b>GLM-5.2</b></td><td>744B–1T (MoE, 32–40B active)</td><td>Top-tier code and agents for large companies</td><td>8 × H200 / B200</td><td>Modified MIT / MIT</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="hw">
+      <article class="hw__card">
+        <span class="tag tag--blue">S</span>
+        <h3>Workgroup server</h3>
+        <p class="hw__spec">1–2 × RTX PRO 6000 (96 GB) · 256–512 GB RAM · NVMe</p>
+        <p class="hw__users">20–50 users</p>
+        <b class="hw__price">≈ $22–75k</b>
+      </article>
+      <article class="hw__card hw__card--grad">
+        <span class="tag tag--white">M</span>
+        <h3>Enterprise server</h3>
+        <p class="hw__spec">4–8 × RTX PRO 6000 (384–768 GB) or 4 × H200</p>
+        <p class="hw__users">100–300 users</p>
+        <b class="hw__price">≈ $110–320k</b>
+      </article>
+      <article class="hw__card">
+        <span class="tag tag--blue">L</span>
+        <h3>GPU cluster</h3>
+        <p class="hw__spec">HGX 8 × H200 / B200, scaling by adding nodes</p>
+        <p class="hw__users">1,000–3,000+ users</p>
+        <b class="hw__price">≈ $420–600k per node</b>
+      </article>
+    </div>
+    <p class="note">GPU prices rose in 2026 and fluctuate widely (RTX PRO 6000 ≈ $8.6–16k, RTX 5090 ≈ $3.5–4.8k, server DDR5 ≈ $30–40 per GB). In Uzbekistan, logistics, customs and 12% VAT are added on top. An alternative to buying: renting GPU servers in a data center.</p>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="cta-band">
+  <div class="wrap cta-band__inner">
+    <div>
+      <h2 class="h2">Take the step toward your own<br/>corporate AI</h2>
+      <p class="text">We'll help determine which configuration fits your business</p>
+    </div>
+    <div class="cta-band__btns">
+      <a href="#calc" class="btn btn--navy btn--arrow btn--wide">Calculate <span class="arrow arrow--white"></span></a>
+      <a href="#contact" class="btn btn--outline btn--wide">Get a consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MATERIALS ============ -->
+<section class="section" id="materials">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="h2">Useful materials</h2>
+      <a href="https://github.com/zhumaniezov/cetus-ai/tree/main/docs" target="_blank" rel="noopener" class="btn btn--navy btn--arrow">All materials <span class="arrow arrow--white"></span></a>
+    </div>
+    <div class="materials">
+      <a class="material" href="https://github.com/zhumaniezov/cetus-ai/blob/main/docs/models-and-hardware.md" target="_blank" rel="noopener"><h3>Local LLM reference</h3><p>All current open-weight models: parameters, licenses, how much VRAM they need (in Russian)</p></a>
+      <a class="material" href="https://github.com/zhumaniezov/cetus-ai/blob/main/docs/models-and-hardware.md#3-лицензии-что-можно-ставить-у-клиента" target="_blank" rel="noopener"><h3>Open-weight model licenses</h3><p>Which models can be legally deployed on client premises, and where restrictions apply (in Russian)</p></a>
+      <a class="material" href="https://github.com/zhumaniezov/cetus-ai/blob/main/docs/models-and-hardware.md#2-правила-оценки-память-moe-kv-кэш-движки" target="_blank" rel="noopener"><h3>How to size a server for an LLM</h3><p>Model parameters, VRAM, quantization and user count: simple rules (in Russian)</p></a>
+      <a class="material" href="#faq"><h3>RAG or fine-tuning?</h3><p>How the two ways to “teach” AI about your company differ</p></a>
+      <a class="material" href="#why"><h3>On-premise AI and the personal data law</h3><p>What changed after the 2026 amendments and what must still be stored in Uzbekistan</p></a>
+      <a class="material" href="#process"><h3>Why deployment takes months</h3><p>What a project consists of and where the real value lies</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section--blue" id="faq">
+  <div class="wrap">
+    <h2 class="h2">Frequently asked questions</h2>
+    <div class="faq">
+      <details><summary>How much worse is a local model than ChatGPT?</summary><p>For most work tasks (document Q&A, emails, analytics, code), modern open-weight models such as DeepSeek V4 and Qwen3.8 are close to the cloud flagships. And on questions about your company they are often more accurate, because they are connected to your documents.</p></details>
+      <details><summary>Why does deployment take so long?</summary><p>Installing a model takes a couple of days. The long and valuable part is everything else: collecting and cleaning documents, setting up access rights, integrating with 1C and CRM, fine-tuning the model, training people and embedding AI into processes. That is why we start with a 6–10 week pilot and then scale.</p></details>
+      <details><summary>Do we have to buy a server?</summary><p>No. For a pilot you can rent a GPU server in a data center or use existing hardware. Buying pays off under constant load and strict security requirements.</p></details>
+      <details><summary>What does “training AI for your company” mean?</summary><p>There are two levels. First: a knowledge base (RAG). The model searches your documents for the answer and cites the source, and document changes are picked up immediately. Second: fine-tuning. The model learns your terminology, style and specific tasks. Most projects start with RAG.</p></details>
+      <details><summary>Which languages will the assistant work in?</summary><p>Any your company needs: Uzbek, Russian, English, Chinese, Korean, German, French and others. Modern open-weight models support 100+ languages, but quality in each language varies from model to model. During the audit we test candidates on your real questions and, if needed, fine-tune the model on texts and terminology in the target language, such as Uzbek.</p></details>
+      <details><summary>Who will maintain the system after deployment?</summary><p>We can, under a support contract, or your IT team can: we hand over documentation, train administrators and help build in-house MLOps expertise.</p></details>
+      <details><summary>Do you work only in Uzbekistan?</summary><p>Our main focus is Tashkent and the regions of Uzbekistan. We are also open to projects in Kazakhstan, Kyrgyzstan and other CIS countries: audit and development are done remotely, and installation is handled by local partners.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="wrap contact">
+    <div class="contact__text">
+      <h2 class="h2">Let's discuss your project</h2>
+      <p class="text">Tell us about your company and goals. We'll reply within one business day and offer a free one-hour consultation.</p>
+      <ul class="contact__list" id="contactList"></ul>
+    </div>
+
+    <form class="form" id="leadForm" novalidate>
+      <div class="form__row">
+        <label>Name*<input name="name" required autocomplete="name" /></label>
+        <label>Company*<input name="company" required autocomplete="organization" /></label>
+      </div>
+      <div class="form__row">
+        <label>Phone or Telegram*<input name="contact" required placeholder="+998 __ ___-__-__ / @username" /></label>
+        <label>Employees
+          <select name="size">
+            <option>up to 50</option><option selected>50–300</option><option>300–1000</option><option>1000+</option>
+          </select>
+        </label>
+      </div>
+      <label>Plan
+        <select name="plan" id="planSelect">
+          <option>Not sure yet, need a consultation</option>
+          <option>Start</option><option>Business</option><option>Enterprise</option>
+          <option>Individual services</option>
+        </select>
+      </label>
+      <fieldset>
+        <legend>Interested in</legend>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="svc" value="Audit" /><span>Audit</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Server and hardware" /><span>Server and hardware</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Knowledge base" /><span>Knowledge base</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Fine-tuning" /><span>Fine-tuning</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Coding assistant" /><span>Coding assistant</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Integrations / agents" /><span>Integrations / agents</span></label>
+        </div>
+      </fieldset>
+      <label>Task<textarea name="message" id="messageField" rows="4" placeholder="For example: we want an AI assistant for 200 employees that answers questions about our policies and 1C; data must not leave the company"></textarea></label>
+      <button type="submit" class="btn btn--navy btn--block btn--arrow">Send request <span class="arrow arrow--white"></span></button>
+      <p class="form__hint">By clicking the button, you consent to the processing of the data provided for the purpose of responding to your request.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <svg class="footer__waves" viewBox="0 0 1600 420" preserveAspectRatio="none" aria-hidden="true">
+    <g fill="none" stroke="#5c83e7" stroke-linecap="round" stroke-width="3">
+      <path d="M-20 120 C 180 60 360 180 560 120 S 940 60 1140 120 S 1460 180 1620 110" stroke-opacity=".28" stroke-dasharray="380 26 90 26"/>
+      <path d="M-20 200 C 200 140 380 260 600 200 S 980 140 1180 200 S 1480 250 1620 190" stroke-opacity=".22" stroke-dasharray="520 30 60 30"/>
+      <path d="M-20 280 C 220 220 400 330 640 280 S 1020 220 1220 280 S 1500 330 1620 270" stroke-opacity=".16" stroke-dasharray="260 28 160 28"/>
+      <path d="M-20 360 C 240 300 420 410 680 360 S 1060 300 1260 360 S 1520 410 1620 350" stroke-opacity=".1"/>
+    </g>
+  </svg>
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a href="#top" class="logo logo--white"><span class="logo__icon" aria-hidden="true"></span><span>CetusAI</span></a>
+      <p>On-premise AI deployment for companies</p>
+      <p class="muted">Tashkent, Uzbekistan</p>
+      <div id="footerContacts"></div>
+      <p class="footer__copy">© <span id="year"></span> Cetus AI<br/><span class="muted">Prices on this site are for information only and do not constitute a public offer.</span></p>
+    </div>
+    <div class="footer__col">
+      <h4>Services</h4>
+      <a href="#services">AI audit and strategy</a><a href="#services">Hardware selection and supply</a><a href="#services">LLM deployment</a><a href="#services">Knowledge base (RAG)</a><a href="#services">Model fine-tuning</a><a href="#services">Integrations and agents</a>
+    </div>
+    <div class="footer__col">
+      <h4>Pricing</h4>
+      <a href="#pricing">Start</a><a href="#pricing">Business</a><a href="#pricing">Enterprise</a><a href="#pricing">Support</a><a href="#calc">Calculator</a>
+    </div>
+    <div class="footer__col">
+      <h4>Resources</h4>
+      <a href="#stack">Models & hardware</a><a href="#materials">Materials</a><a href="#faq">FAQ</a><a href="#contact">Contacts</a>
+    </div>
+  </div>
+</footer>
+
+<a href="#contact" class="float-btn"><span class="float-btn__q">?</span>Ask a question</a>
+
+<!-- Modal -->
+<div class="modal" id="modal" hidden>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal__close" id="modalClose" aria-label="Close">×</button>
+    <h3 id="modalTitle">Request ready</h3>
+    <p id="modalText">Send it the way that suits you best:</p>
+    <pre class="modal__pre" id="modalPre"></pre>
+    <div class="modal__actions" id="modalActions"></div>
+  </div>
+</div>
+
+<!-- SVG sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="21" r="13"/><path d="M31 31l10 10"/></g></symbol>
+  <symbol id="i-server" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="36" height="14" rx="5"/><rect x="6" y="28" width="36" height="14" rx="5"/><path d="M13 13h.01M13 35h.01M21 13h12M21 35h12"/></g></symbol>
+  <symbol id="i-chat" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6c10 0 18 7 18 16s-8 16-18 16c-2.3 0-4.5-.4-6.5-1L8 41l2.6-8.2C7.7 30 6 26.2 6 22 6 13 14 6 24 6Z"/><path d="M16 19h16M16 26h10"/></g></symbol>
+  <symbol id="i-code" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-4 0-6 2-6 6v5c0 3-2 5-4 5 2 0 4 2 4 5v5c0 4 2 6 6 6M32 8c4 0 6 2 6 6v5c0 3 2 5 4 5-2 0-4 2-4 5v5c0 4-2 6-6 6"/><path d="M27 16l-6 16"/></g></symbol>
+  <symbol id="i-pulse" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="36" height="36" rx="9"/><path d="M6 25h9l4-8 6 15 4-7h13"/></g></symbol>
+</svg>
+
+<script src="../i18n/en.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>

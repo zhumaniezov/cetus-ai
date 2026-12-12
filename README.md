@@ -17,3 +17,14 @@
 python -m http.server 8765
 ```
 и откройте http://localhost:8765
+
+## Языки (RU / EN / UZ)
+
+Русская `index.html` — единственная страница, которую правят руками. Английская и узбекская собираются из неё:
+
+```
+python tools/i18n.py extract   # собрать все русские строки в i18n/strings.json
+python tools/i18n.py build     # en/index.html, uz/index.html, i18n/en.js, i18n/uz.js
+```
+
+Переводы лежат в `i18n/en.json` и `i18n/uz.json` (русский текст → перевод). Если строки нет в словаре, `build` остановится и покажет, что перевести.
