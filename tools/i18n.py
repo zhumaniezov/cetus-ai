@@ -18,7 +18,7 @@ SRC = ROOT / "index.html"
 APP = ROOT / "app.js"
 I18N = ROOT / "i18n"
 SITE = "https://zhumaniezov.github.io/cetus-ai/"
-LANGS = {"en": "English", "uz": "Oʻzbekcha"}
+LANGS = {"en": "English", "uz": "Özbekça"}
 
 CYR = re.compile("[А-Яа-яЁё]")
 VOID = {"br", "img", "input", "meta", "link", "hr", "source", "wbr", "col", "area", "base", "embed", "param", "track"}
