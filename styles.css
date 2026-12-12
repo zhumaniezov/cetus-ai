@@ -118,7 +118,7 @@ a:hover > .arrow, .btn:hover > .arrow { transform: translateX(4px); }
 /* ---------- Hero ---------- */
 .hero {
   position: relative; overflow: hidden;
-  min-height: max(640px, 96vh);
+  min-height: min(max(640px, 96vh), 1100px);
   padding: 120px var(--pad) 56px;
   background: linear-gradient(#5c83e7, #a5bfff);
   border-radius: 0 0 30px 30px;
@@ -128,7 +128,7 @@ a:hover > .arrow, .btn:hover > .arrow { transform: translateX(4px); }
   content: ""; position: absolute; inset: 0;
   background: radial-gradient(192.92% 90.26% at 89.63% 69.44%, #adbbff 0%, #2c69ee 100%);
 }
-.hero__sonar { position: absolute; right: 0; top: 0; width: min(760px, 50vw); z-index: 1; pointer-events: none; }
+.hero__sonar { position: absolute; right: max(0px, calc(50% - 1000px)); top: 0; width: min(760px, 50vw); z-index: 1; pointer-events: none; }
 .hero__sonar .ring { transform-origin: 640px 0; }
 .hero__sonar .ring--a { animation: sweep 60s linear infinite; }
 .hero__sonar .ring--b { animation: sweep 80s linear infinite reverse; }
@@ -139,7 +139,7 @@ a:hover > .arrow, .btn:hover > .arrow { transform: translateX(4px); }
 .hero__copy { display: grid; gap: 22px; }
 .hero__whale {
   position: absolute; z-index: 1;
-  left: -3%; top: 9%;
+  left: max(-3%, calc(50% - 940px)); top: 9%;
   width: min(1180px, 64vw); height: auto;
   filter: drop-shadow(0 40px 60px rgba(14, 30, 120, .28));
   animation: swim 9s ease-in-out infinite;
@@ -176,7 +176,7 @@ a:hover > .arrow, .btn:hover > .arrow { transform: translateX(4px); }
 .stat span { font-size: var(--fs-card); color: var(--muted); }
 
 /* models wall */
-.wall { margin-top: 56px; overflow: hidden; display: grid; gap: 14px; -webkit-mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.wall { max-width: 1776px; margin: 56px auto 0; overflow: hidden; display: grid; gap: 14px; -webkit-mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
 .wall__row { overflow: hidden; }
 .wall__track { display: flex; gap: 14px; width: max-content; animation: marquee 40s linear infinite; padding-right: 14px; }
 .wall__row--rev .wall__track { animation-direction: reverse; }
