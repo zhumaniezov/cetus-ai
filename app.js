@@ -1,5 +1,5 @@
 /* =========================================================
-   Sirdosh AI: site logic
+   Cetus AI: site logic
    ---------------------------------------------------------
    НАСТРОЙКА: замените контакты ниже на свои.
    FORM_ENDPOINT: если подключите Formspree / свой backend,
@@ -326,7 +326,7 @@ form.addEventListener("submit", async (e) => {
   const d = new FormData(form);
   const svc = d.getAll("svc");
   const text =
-`Заявка: Sirdosh AI
+`Заявка: Cetus AI
 Имя: ${d.get("name")}
 Компания: ${d.get("company")}
 Контакт: ${d.get("contact")}
