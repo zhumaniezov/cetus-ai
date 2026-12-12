@@ -84,7 +84,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .header.is-solid { background: #fff; color: var(--navy); box-shadow: 0 4px 24px rgba(20,45,153,.08); }
 .header__inner { display: flex; align-items: center; gap: 28px; max-width: 1776px; margin: 0 auto; }
 .logo { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 22px; letter-spacing: -0.01em; }
-.logo__icon { width: 34px; height: 24px; }
+.logo__icon { width: 40px; height: 25px; }
 .nav { display: flex; align-items: center; gap: 26px; font-size: 18px; }
 .nav a { display: inline-flex; align-items: center; gap: 6px; opacity: .95; }
 .nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
